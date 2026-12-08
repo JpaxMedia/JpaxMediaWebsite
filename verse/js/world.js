@@ -6,13 +6,13 @@
   const STOPS = [
     { t: 0.0, rail: 'Studio', lane: 'start', hero: true,
       eyebrow: 'JPAX Media · Greenville, SC',
-      h: 'Bring them <em>in.</em> Catch the money.',
-      body: 'A creative and systems studio for established owners. The Brand Studio brings customers in. The system catches the money. This road is both halves.',
+      h: 'Your business grew. <em>Your systems should too.</em>',
+      body: 'A founder-led creative and business systems studio. The Creative Studio is how a business gets seen. Business Systems is how it runs as it grows. This road is both.',
       julian: 'I shoot it, write it, build it, and answer the phone. Same practice. Same standard.',
-      calc: 'closed', room: ['studio', 'Step into the studio'],
+      room: ['studio', 'Step into the studio'],
       primary: { label: 'Start the drive →', go: 1 } },
     { t: 0.17, rail: 'Get seen', lane: 'studio',
-      eyebrow: 'Brand Studio · Get seen',
+      eyebrow: 'Creative Studio · Get seen',
       h: 'Nobody’s heard of us <em>yet.</em>',
       body: 'Send the idea. Get the film, made the way the project needs: animated, cut from your own footage, or filmed on location. Cut wide and vertical. Then one idea, pushed until it pays.',
       offers: [['Video Studio, edited', 'from $1,200'], ['Video Studio, animated', 'from $2,500'], ['Video Studio, filmed', 'from $3,500'], ['Content branding', 'from $1,200/mo'], ['Campaigns', 'from $1,500/mo + ad spend']],
@@ -20,43 +20,42 @@
       room: ['cinema', 'Step into the cinema'],
       link: { label: 'See the Video Studio', href: 'https://jpaxmedia.com/video-studio' } },
     { t: 0.33, rail: 'Get chosen', lane: 'studio',
-      eyebrow: 'Brand Studio · Get chosen',
+      eyebrow: 'Creative Studio · Get chosen',
       h: 'People look us up, then call <em>someone else.</em>',
       body: 'A custom site built around the jobs you want more of. Fast on a phone, easy to book from, written to sound like you. Your domain, your accounts.',
       offers: [['Website creation', 'from $3,500'], ['Web management', 'from $400/mo']],
       proof: { text: 'Six sites I built, live on the phones: Southern Pavers, 27 Birds, Apex Trophy Expeditions, Anthony D’Antonio’s music hub, Bats Reacts, and jpaxmedia.com. The Southern Pavers site has tracked 1,706 visitors with the system behind it, and I still run the 27 Birds site and its lead system.', src: 'Visitor count: JPAX pixel' },
       room: ['storefront', 'Book from the phone'],
       link: { label: 'Walk the Studio route', href: 'https://jpaxmedia.com/studio' } },
-    { t: 0.49, rail: 'Build it', lane: 'studio',
-      eyebrow: 'Brand Studio · Build it',
+    { t: 0.49, rail: 'What I build', lane: 'systems',
+      eyebrow: 'Business Systems · What I build',
       h: 'Our software doesn’t fit <em>how we work.</em>',
-      body: 'Tell me how your business actually runs, and I build the tool around it: quoting tools, customer portals, dashboards, visualizers. Scoped first, then built, and yours when it ships.',
-      offers: [['Custom app builds', 'from $8,000']],
+      body: 'Tell me how your business actually runs, and I build around it: customer portals, quoting tools, dashboards, workflows, automation. Scoped first, then built, and yours when it ships.',
+      offers: [['Business Systems', 'Quoted per project']],
       proof: { text: 'Four bays in the lab. The Southern Pavers patio visualizer is live, and 54 people have opened it so far. The Apex Trophy Expeditions booking system is being built now, shown on sample data. Jupiter is the system I run JPAX on, shown on example data and phantom clients. The last bay is how I’d build yours.' },
       room: ['workshop', 'See where it’s built'],
-      link: { label: 'Ask about an app', href: 'https://jpaxmedia.com/ops-audit?interest=app#book' } },
-    { t: 0.64, rail: 'Ops Audit', lane: 'systems',
-      eyebrow: 'Systems · The Ops Audit',
-      h: 'The calls come in. The money <em>doesn’t.</em>',
-      body: 'Two weeks. I track every call to your line, mystery-shop your after-hours response, and dig up the estimates nobody chased. You get a scored report card, the money math, and a 90-day roadmap.',
-      calc: 'open', room: ['cabin', 'Read the report card'],
-      offers: [['Ops Audit', '$2,000 flat']],
-      note: 'Credited toward the install if you move forward.',
-      primary: { label: 'Book an Ops Audit', href: 'https://jpaxmedia.com/ops-audit?lane=systems#book' } },
-    { t: 0.79, rail: 'Install', lane: 'systems',
-      eyebrow: 'Systems · System Install',
-      h: 'Every call <em>answered.</em>',
-      body: '24/7 call answering, a text back to every missed call within 60 seconds, estimate follow-up on day 1, 3, 7 and 14, a review engine, one CRM pipeline and one dashboard.',
-      offers: [['System Install', 'from $12,000']], room: ['hall', 'See the dashboard'],
-      note: '4 to 6 weeks, plus a 30-day tuning window. I don’t sell pieces. The system works because everything works together.' },
-    { t: 0.95, rail: 'Partner', lane: 'systems',
-      eyebrow: 'Systems · Operating Partner',
+      link: { label: 'Discuss your project', href: 'https://jpaxmedia.com/start?interest=app#book' } },
+    { t: 0.64, rail: 'Understand', lane: 'systems',
+      eyebrow: 'Business Systems · Understand',
+      h: 'The work comes in. Then it <em>slips between hands.</em>',
+      body: 'Growth changes how the work moves. The call nobody returns, the estimate nobody chases, the schedule that lives on one whiteboard. It starts with a free conversation: how the work moves through your company, and the one bottleneck worth fixing first.',
+      room: ['cabin', 'Step into the discovery room'],
+      offers: [['Discovery conversation', 'Free · about 30 minutes'], ['Operations Diagnostic', 'Optional · priced to the scope']],
+      note: 'A diagnostic only when the scope needs a deeper look. Credited to the build if you go ahead. Most projects don’t need one.',
+      primary: { label: 'Discuss your project', href: 'https://jpaxmedia.com/start?lane=systems#book' } },
+    { t: 0.79, rail: 'Design & build', lane: 'systems',
+      eyebrow: 'Business Systems · Design and build',
+      h: 'Built around <em>how you run.</em>',
+      body: 'Same shop, now on its own system. First we agree in writing on the scope, the price, who owns what, and what support looks like. Then I build it, connect it to the software you already use, test it, and train your team. You own it.',
+      offers: [['Business Systems project', 'Quoted per project']], room: ['hall', 'See the handoff'],
+      note: 'A written proposal, with a deposit to start.' },
+    { t: 0.95, rail: 'Improve', lane: 'systems',
+      eyebrow: 'Business Systems · Improve',
       h: 'Who doesn’t want <em>their own system?</em>',
-      body: 'I run the machine with you: call answering tuned from real transcripts, a new fix each month, and a monthly read on how the system is doing.',
+      body: 'A system isn’t finished at launch. As your Operating Partner, I keep it running inside a written support boundary, ship one improvement every month, and send a scorecard of the numbers it actually tracks.',
       offers: [['Operating Partner', 'from $1,500/mo']],
-      note: 'I only build for one shop per trade in each market.',
       city: true,
-      primary: { label: 'Book an Ops Audit', href: 'https://jpaxmedia.com/ops-audit?lane=systems#book' },
+      primary: { label: 'Discuss your project', href: 'https://jpaxmedia.com/start#book' },
       link: { label: 'Walk the Studio route', href: 'https://jpaxmedia.com/studio' } }
   ];
   const PMAX = STOPS[STOPS.length - 1].t;
@@ -69,7 +68,7 @@
   // ---------- UI ----------
   const railBtns = [];
   (function buildRail() {
-    const groups = [['', [0]], ['Brand Studio', [1, 2, 3]], ['Systems', [4, 5, 6]]];
+    const groups = [['', [0]], ['Creative Studio', [1, 2]], ['Business Systems', [3, 4, 5, 6]]];
     for (const [lane, ids] of groups) {
       const g = document.createElement('div'); g.className = 'rail-group';
       const l = document.createElement('div'); l.className = 'rail-lane'; l.textContent = lane || ' ';
@@ -86,37 +85,9 @@
     }
   })();
 
-  // ---------- Your numbers: the site's calculator, inputs stay in this browser ----------
-  const NUM_KEY = 'jpax-world-numbers';
-  const nums = { missed: 8, rate: 30, value: 400 };
-  let numsVersion = 0, entered = false;
-  try { const saved = JSON.parse(localStorage.getItem(NUM_KEY)); if (saved) { Object.assign(nums, saved); entered = true; } } catch (e) {}
-  const loss = () => Math.round(nums.missed * nums.rate / 100 * nums.value * 52);
+  // the retired missed-call calculator kept its inputs in this browser; clear them
+  try { localStorage.removeItem('jpax-world-numbers'); } catch (e) {}
   const money = n => '$' + n.toLocaleString('en-US');
-  // 1 is the site's default road (8 × 30% × $400); a bigger loss means thicker fog and more calls lost
-  const severity = () => Math.min(3, Math.max(0.25, loss() / 49920));
-  const mathLine = () => nums.missed + ' missed calls × ' + nums.rate + '% × ' + money(nums.value) + ' × 52 weeks';
-  function calcHTML(open) {
-    const field = (k, label, min, max, step, pre, post) => '<label><span>' + label + '</span><span class="calc-in">' + (pre || '')
-      + '<input type="number" inputmode="numeric" min="' + min + '" max="' + max + '" step="' + step + '" data-k="' + k + '" value="' + nums[k] + '">' + (post || '') + '</span></label>';
-    return '<details class="calc"' + (open ? ' open' : '') + '><summary><span>Your numbers</span><span class="calc-sum">' + money(loss()) + ' a year</span></summary>'
-      + '<div class="calc-grid">' + field('missed', 'Missed a week', 0, 500, 1) + field('rate', 'Would book', 0, 100, 5, '', '%') + field('value', 'Average job', 0, 100000, 50, '$') + '</div>'
-      + '<div class="calc-result"><span class="calc-big">' + money(loss()) + '</span><span>a year slipping off the road</span></div>'
-      + '<div class="calc-math">' + mathLine() + '</div>'
-      + '<small>Rough estimate from your inputs. The Ops Audit measures the real number.</small></details>';
-  }
-  function bindCalc(root) {
-    root.querySelectorAll('.calc input').forEach(inp => inp.addEventListener('input', () => {
-      const v = parseFloat(inp.value);
-      if (!isFinite(v) || v < 0) return;
-      nums[inp.dataset.k] = Math.min(+inp.max, v);
-      numsVersion++; entered = true; emit('numbers');
-      try { localStorage.setItem(NUM_KEY, JSON.stringify(nums)); } catch (e) {}
-      root.querySelectorAll('.calc-big').forEach(el => el.textContent = money(loss()));
-      root.querySelectorAll('.calc-sum').forEach(el => el.textContent = money(loss()) + ' a year');
-      root.querySelectorAll('.calc-math').forEach(el => el.textContent = mathLine());
-    }));
-  }
 
   function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   function renderPanel(i) {
@@ -124,7 +95,6 @@
     let html = '<div class="eyebrow">' + s.eyebrow + '</div>';
     html += s.hero ? '<h1>' + s.h + '</h1>' : '<h2>' + s.h + '</h2>';
     html += '<p>' + s.body + '</p>';
-    if (s.calc) html += calcHTML(s.calc === 'open');
     if (s.julian) html += '<div class="julian"><div class="eyebrow">From Julian</div><q>' + s.julian + '</q></div>';
     if (s.offers) html += '<div class="offers">' + s.offers.map(o => '<div class="offer"><span>' + o[0] + '</span><span>' + o[1] + '</span></div>').join('') + '</div>';
     if (s.note) html += '<div class="note">' + s.note + '</div>';
@@ -147,7 +117,6 @@
     panel.innerHTML = html;
     panel.querySelectorAll('[data-lower]').forEach(b => b.addEventListener('click', () => api.setLowered(true)));
     panel.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => goTo(+b.dataset.go)));
-    bindCalc(panel);
     panel.querySelectorAll('[data-room]').forEach(b => b.addEventListener('click', () => window.JPAXRooms && window.JPAXRooms.enter(b.dataset.room, { stop: i })));
     panel.querySelectorAll('[data-city]').forEach(b => b.addEventListener('click', () => window.JPAXCity && window.JPAXCity.enter()));
   }
@@ -258,8 +227,8 @@
     { u: 0.205, side: -1, off: 14, focusY: 6.5, r: 9 },   // Get seen: the billboard plays the ad
     { u: 0.365, side: 1, off: 28, focusY: 4.6, focusYN: 3.4, r: 25, yaw: 0.7, fx: 9 }, // Get chosen: six giant phones show real sites
     { u: 0.515, side: -1, off: 15.5, focusY: 3.1, r: 22, lift: 1.6, yaw: -0.3, fx: -12 }, // Build it: Julian's app lab, four bays
-    { u: 0.675, side: 1, off: 23, focusY: 3, r: 24, fx: 6 }, // Ops Audit: the shop at night, its calls ringing out
-    { u: 0.825, side: -1, off: 17, focusY: 3, r: 24, backN: 12, liftN: 2 },    // Install: the shop re-clad and wired, scaffolding still up
+    { u: 0.675, side: 1, off: 23, focusY: 3, r: 24, fx: 6 }, // Understand: the shop at night, its work slipping
+    { u: 0.825, side: -1, off: 17, focusY: 3, r: 24, backN: 12, liftN: 2 },    // Design & build: the shop re-clad and wired, scaffolding still up
     { u: 0.99, side: 1, off: 25, focusY: 3.4, r: 30, fx: 14.5, backN: 18, liftN: 3.5, fxN: 5 } // Partner: the shop grown, a new wing and a fleet
   ];
   for (const s of SITES) {
@@ -643,7 +612,7 @@
     const P = 84;
     x.fillStyle = '#161310'; x.fillRect(0, 0, w, h);
     x.textAlign = 'left'; x.textBaseline = 'alphabetic';
-    x.fillStyle = '#A79E90'; x.font = '600 30px ' + SANS; spaced(x, 6); x.fillText('BRAND STUDIO · WEBSITES', P, 130); spaced(x, 0);
+    x.fillStyle = '#A79E90'; x.font = '600 30px ' + SANS; spaced(x, 6); x.fillText('CREATIVE STUDIO · WEBSITES', P, 130); spaced(x, 0);
     x.fillStyle = '#ECE6DA'; x.font = '300 84px ' + SERIF; x.fillText('People look', P, 250); x.fillText('you up.', P, 342);
     x.fillStyle = '#8BE8A6'; x.font = 'italic 300 84px ' + SERIF; x.fillText('Make them call.', P, 434);
     const pts = ['Built around the jobs you want more of', 'Fast on a phone', 'Easy to book from', 'Written to sound like you', 'Your domain, your accounts'];
@@ -701,7 +670,7 @@
     });
   }
 
-  // 3. Build it: Julian's app lab (blender/landmarks.py buildshop()). Four bays, one section each:
+  // 3. What I build: Julian's app lab (blender/landmarks.py buildshop()). Four bays, one section each:
   // the Southern Pavers patio visualizer, the Apex booking system, Jupiter, and the custom app service.
   // Each bay has a name sign, a big screen (a real walkthrough film, or the sketch-to-tool animation for
   // the service) and an explainer board. Samples and example data are labeled on the board.
@@ -720,9 +689,9 @@
       steps: ['Every client, job, invoice and date in one place.', 'Each client gets a portal scoped to their work.', 'Nova drafts the next step. I approve it first.', 'Every action is logged, start to finish.'],
       tag: 'REAL · SHOWN ON EXAMPLE DATA, PHANTOM CLIENTS', real: true },
     { name: 'Your app', video: null,
-      eyebrow: 'BRAND STUDIO · CUSTOM APP BUILDS', h: ['Built around', 'how you work.'],
+      eyebrow: 'BUSINESS SYSTEMS · CUSTOM APPS', h: ['Built around', 'how you work.'],
       steps: ['You show me how the business actually runs.', 'I scope what it must do for your crew and customers.', 'I build it, and you test it on real work.', 'It ships, and the code and accounts are yours.'],
-      tag: 'FROM $8,000 · SCOPED FIRST, THEN BUILT', real: true, service: true }
+      tag: 'SCOPED FIRST · QUOTED PER PROJECT', real: true, service: true }
   ];
   const BUILD = { bays: [], big: null };
   {
@@ -876,7 +845,7 @@
   const shopWired = shopSite(5, 'shopwired', m => { SHOP.wired = m; });
   shopSite(6, 'shopbusy');
   near(6, () => { const go = () => window.JPAXCity ? window.JPAXCity.load() : setTimeout(go, 250); go(); });
-  // a call line from a house to the roof: before the install it fades out partway, after it lands green
+  // a line from a house to the roof: before the system it fades out partway, after it lands green
   function callLine(g, a, b, landed) {
     const c = a.clone().lerp(b, 0.5); c.y += 5;
     const curve = new THREE.QuadraticBezierCurve3(a, c, b), T = 40, R = 5;
@@ -890,8 +859,8 @@
     g.add(m);
     return { m, curve };
   }
-  // a lit call-log sign out by the road: the audit writes down each call as it rings out,
-  // and after the install the same sign logs them answered (an example night, labeled)
+  // a lit work-log sign out by the road: before the system, the work that slips this week;
+  // once the shop is on its system, the same sign logs it handled (an example week, labeled)
   // on a phone the panel covers the lower half of the screen, so there the sign hangs on the gable instead
   function callSign(g) {
     const c = canvasTex(1024, 560), frame = new THREE.MeshBasicMaterial({ color: 0x14110e });
@@ -917,8 +886,8 @@
   }
   const CLOCK = { min: 21 * 60 + 38, next: 0 };
   function clockLabel(m) { const h = Math.floor(m / 60) % 24, mm = m % 60; return ((h + 11) % 12 + 1) + ':' + String(mm).padStart(2, '0') + (h < 12 ? ' AM' : ' PM'); }
-  const MISSED = ['Rang out, no voicemail', 'Missed, after hours', 'Voicemail, never called back', 'Rang out, called someone else'];
-  const ANSWERED = ['Answered, visit booked', 'Answered, estimate sent', 'Missed, texted back in 0:41', 'Answered, follow-up set'];
+  const MISSED = ['Estimate sent, no follow-up', 'Customer called twice for status', 'Job only on the whiteboard', 'Call missed, no callback'];
+  const ANSWERED = ['Estimate followed up, day 3', 'Customer sent a status update', 'Crew schedule updated', 'Missed call, texted back'];
   function logCall(sign, after) {
     CLOCK.min += 6 + Math.floor(Math.random() * 14);
     const pool = (after ? ANSWERED : MISSED).filter(w => !sign.rows[0] || w !== sign.rows[0][1]);
@@ -931,20 +900,20 @@
     x.fillStyle = '#161310'; x.fillRect(0, 0, 1024, 560);
     x.textBaseline = 'alphabetic'; x.textAlign = 'left';
     x.fillStyle = '#A79E90'; x.font = '600 32px ' + SANS; spaced(x, 5);
-    x.fillText(after ? 'SYSTEM INSTALL · CALL LOG' : 'OPS AUDIT · CALL LOG', 52, 72);
-    x.textAlign = 'right'; x.fillText(after ? 'EVERY CALL' : 'NIGHT 3 OF 14', 972, 72); spaced(x, 0); x.textAlign = 'left';
+    x.fillText(after ? 'ON THE SYSTEM · WORK LOG' : 'THE WORK · THIS WEEK', 52, 72);
+    x.textAlign = 'right'; x.fillText('EXAMPLE', 972, 72); spaced(x, 0); x.textAlign = 'left';
     x.fillStyle = '#2A2622'; x.fillRect(52, 96, 920, 2);
     sign.rows.forEach(([tm, what], k) => {
       const y = 188 + k * 120;
       x.globalAlpha = 1 - k * 0.35;
       x.fillStyle = '#A79E90'; x.font = '500 40px ' + SANS; x.fillText(tm, 52, y - 52);
-      x.fillStyle = /^Answered|texted/.test(what) ? '#8BE8A6' : '#ECE6DA'; x.font = '600 58px ' + SANS; x.fillText(what, 52, y + 8, 920);
+      x.fillStyle = after ? '#8BE8A6' : '#ECE6DA'; x.font = '600 58px ' + SANS; x.fillText(what, 52, y + 8, 920);
       x.globalAlpha = 1;
     });
     x.fillStyle = '#2A2622'; x.fillRect(52, 432, 920, 2);
     x.fillStyle = ink; x.font = '400 64px ' + SERIF;
-    x.fillText(after ? 'Answered: ' + (sign.count || 0) + ' of ' + (sign.count || 0) : 'Missed tonight: ' + (sign.count || 0), 52, 512);
-    x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.textAlign = 'right'; x.fillText('Example night', 972, 508); x.textAlign = 'left';
+    x.fillText(after ? 'Handled this week: ' + (sign.count || 0) : 'Slipped this week: ' + (sign.count || 0), 52, 512);
+    x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.textAlign = 'right'; x.fillText('Example week', 972, 508); x.textAlign = 'left';
     sign.c.tex.needsUpdate = true;
   }
   near(4, () => fetch('models/shop.json').then(r => r.json()).then(meta => {
@@ -952,7 +921,7 @@
     for (const [g, key, landed] of [[shopBefore, 'before', false], [shopWired, 'after', true]]) {
       const ring = glow(0xffd29a, 1.6, 0); ring.position.set(meta.phone[0], meta.phone[1], meta.phone[2] + 0.4); g.add(ring);
       SHOP[key] = { ring, lines: meta.houses.map(h => callLine(g, new THREE.Vector3(...h), roofPt, landed)), sign: callSign(g) };
-      if (!landed) SHOP[key].sign.s.visible = false;   // the audit rig's laptop logs the calls at this stop
+      if (!landed) SHOP[key].sign.s.visible = false;   // the rig's laptop tells this stop's story
       for (const [k, l] of (meta.lamps || []).entries()) { const s = glow(0xffd6a6, k ? 1.6 : 2.6, 0.85); s.position.set(...l); g.add(s); }
       // the town on the hill behind, where the calls come from
       for (let k = 0; k < 9; k++) { const s = glow(0xffcf8f, 0.9 + (k % 3) * 0.3, 0.55); s.material.fog = false; s.position.set(-34 - k * 6, 5 + Math.sin(k * 1.7) * 1.6 + k * 0.5, -46 + (k % 2) * 5); g.add(s); }
@@ -963,18 +932,18 @@
     SHOP.call = glow(0xf3e9d6, 1.8, 0); shopBefore.add(SHOP.call);
   }).catch(e => console.warn('shop layout did not load', e)));
 
-  // 4. The Ops Audit, explained (blender/landmarks.py auditrig()): a giant phone wired to a giant laptop in front of
-  // the dark shop. A 30-second loop in six chapters: the phone rings, the call runs down the cable, the laptop logs
-  // it, two weeks add up, the after-hours mystery call, the estimates nobody chased, then the report card with the
-  // visitor's own numbers. Everything but the visitor's estimate is labeled as an example.
+  // 4. Understand (blender/landmarks.py auditrig()): a giant phone wired to a giant laptop in front of the dark shop.
+  // A 30-second loop in six chapters on how the work moves through a growing company: a request comes in, it goes on
+  // the whiteboard, the estimate nobody chases, the customer who calls twice, Monday's guess, and the one bottleneck
+  // worth fixing first. Every screen is an example and says so.
   const RIG = { phone: null, laptop: null, curve: null, cable: null, pulses: [], shown: false, rang: -1 };
   const RIG_CH = [
-    ['A call comes in.', 'Every call to your line gets logged, day and night.'],
-    ['Nobody picks up.', 'Each miss gets a dollar figure.'],
-    ['Two weeks, every call.', 'Answered, missed, after hours. All of it counted.'],
-    ['After hours, I call you myself.', 'One mystery call from my phone, and I time the callback.'],
-    ['The estimates nobody chased.', 'Already paid for, never followed up.'],
-    ['Your report card.', 'The money math and a 90-day roadmap.']
+    ['A request comes in.', 'A call, a form, a text. Where does it land?'],
+    ['It goes on the whiteboard.', 'One board, and one person who knows where every job stands.'],
+    ['The estimate goes out.', 'Then nobody owns the follow-up.'],
+    ['The customer calls again.', 'To find out where things stand.'],
+    ['Monday, you ask around.', 'How did last week go? Three people, three answers.'],
+    ['One bottleneck worth fixing first.', 'That’s where the build starts.']
   ];
   {
     const g = new THREE.Group();
@@ -1013,17 +982,21 @@
     } catch (e) {}
   }
   function rigClock(t) { const m = 21 * 60 + 47 + Math.floor(t / 30) * 13; return clockLabel(m); }
-  // the phone's screen and the laptop's screen, drawn for any canvas: the road rig and the Ops Audit room share them
+  // the phone's screen and the laptop's screen, drawn for any canvas: the road rig and the discovery room share them
+  // the phone rings in chapter 1 (a new customer) and chapter 4 (the same customer, calling back)
+  const rigRings = ch => ch === 0 || ch === 3;
   function auditPhone(x, w, h, time) {
     const T = reduce ? 27 : time % 30, ch = Math.min(5, Math.floor(T / 5)), lt = T - ch * 5;
-    const ringing = ch === 0 && lt > 0.5 && lt < 4.6 && ((lt - 0.5) % 2) < 1.5;
+    const ringing = rigRings(ch) && lt > 0.5 && lt < 4.6 && ((lt - 0.5) % 2) < 1.5;
     {
       x.fillStyle = '#0c0b0a'; x.fillRect(0, 0, w, h);
       x.textAlign = 'center'; x.textBaseline = 'alphabetic';
       x.fillStyle = '#A79E90'; x.font = '600 26px ' + SANS; x.fillText(rigClock(time), w / 2, 60);
-      if (ch === 0) {
+      if (rigRings(ch)) {
         x.fillStyle = '#A79E90'; x.font = '600 26px ' + SANS; spaced(x, 4); x.fillText('INCOMING CALL', w / 2, 240); spaced(x, 0);
-        x.fillStyle = '#ECE6DA'; x.font = '400 60px ' + SERIF; x.fillText('Your business', w / 2, 320); x.fillText('line', w / 2, 384);
+        x.fillStyle = '#ECE6DA'; x.font = '400 60px ' + SERIF;
+        if (ch === 0) { x.fillText('New', w / 2, 320); x.fillText('customer', w / 2, 384); }
+        else { x.fillText('Same customer,', w / 2, 320); x.fillText('second call', w / 2, 384); }
         for (let k = 0; k < 3; k++) {
           const q = ((lt * 0.8 + k / 3) % 1);
           x.strokeStyle = 'rgba(236,230,218,' + (ringing ? 0.5 * (1 - q) : 0) + ')'; x.lineWidth = 4;
@@ -1031,25 +1004,28 @@
         }
         x.fillStyle = '#ECE6DA'; x.beginPath(); x.arc(w / 2, h * 0.62, 66, 0, 6.283); x.fill();
         x.fillStyle = '#0c0b0a'; x.font = '600 30px ' + SANS; x.fillText('Ring', w / 2, h * 0.62 + 11);
-        x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.fillText('Nobody near the phone', w / 2, h - 80);
+        x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.fillText(ch === 0 ? 'Where does this one land?' : '“Any update on my quote?”', w / 2, h - 80);
       } else if (ch === 1) {
-        x.fillStyle = '#ECE6DA'; x.font = '600 26px ' + SANS; spaced(x, 4); x.fillText('MISSED CALL', w / 2, 240); spaced(x, 0);
-        x.fillStyle = '#ECE6DA'; x.font = '400 60px ' + SERIF; x.fillText('No voicemail', w / 2, 330);
-        x.fillStyle = '#A79E90'; x.font = '400 30px ' + SANS; x.fillText('They called someone else.', w / 2, 400);
-      } else if (ch === 3) {
-        x.fillStyle = '#D9A066'; x.font = '600 26px ' + SANS; spaced(x, 4); x.fillText('JULIAN · CALLING', w / 2, 240); spaced(x, 0);
-        x.fillStyle = '#ECE6DA'; x.font = '400 60px ' + SERIF; x.fillText('Your business', w / 2, 320); x.fillText('line', w / 2, 384);
-        x.fillStyle = '#A79E90'; x.font = '500 34px ' + SANS; x.fillText('0:' + String(Math.min(59, Math.floor(lt * 9))).padStart(2, '0'), w / 2, 460);
-        x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.fillText('After hours, a mystery call', w / 2, h - 80);
+        // the crew group text, where the schedule really lives
+        x.fillStyle = '#A79E90'; x.font = '600 24px ' + SANS; spaced(x, 4); x.fillText('CREW · GROUP TEXT', w / 2, 140); spaced(x, 0);
+        const msgs = [['Who’s on the patio job tomorrow?', 0], ['Check the board', 1], ['Board says Thursday??', 0], ['Ask the office', 1]];
+        msgs.forEach(([m, me], i) => {
+          const y = 210 + i * 118;
+          x.font = '500 28px ' + SANS;
+          const tw = Math.min(w - 90, x.measureText(m).width + 48), bx = me ? w - 30 - tw : 30;
+          x.fillStyle = me ? '#2E3B31' : '#2A2622'; x.fillRect(bx, y, tw, 70);
+          x.fillStyle = '#ECE6DA'; x.textAlign = 'left'; x.fillText(m, bx + 24, y + 46, tw - 40); x.textAlign = 'center';
+        });
+        x.fillStyle = '#6F675D'; x.font = '500 22px ' + SANS; x.fillText('Example messages', w / 2, h - 60);
       } else {
         // the phone's recent calls, the way the owner would see them
         x.fillStyle = '#A79E90'; x.font = '600 24px ' + SANS; spaced(x, 4); x.fillText('RECENTS', w / 2, 140); spaced(x, 0);
         x.textAlign = 'left';
-        const rows = [['Missed', '9:47 PM'], ['Missed', '8:12 PM'], ['Answered', '4:30 PM'], ['Missed', '12:05 PM'], ['Answered', '10:41 AM'], ['Missed', '7:58 AM']];
+        const rows = [['Customer, status', '9:47 AM'], ['Supplier', '8:12 AM'], ['Crew lead', 'Yesterday'], ['New customer', 'Yesterday'], ['Customer, status', 'Mon'], ['Office', 'Mon']];
         rows.forEach(([k, tm], i) => {
           const y = 220 + i * 92;
           x.fillStyle = '#2A2622'; x.fillRect(40, y + 30, w - 80, 2);
-          x.fillStyle = k === 'Missed' ? '#ECE6DA' : '#ECE6DA'; x.font = '500 34px ' + SANS; x.fillText(k, 40, y);
+          x.fillStyle = '#ECE6DA'; x.font = '500 34px ' + SANS; x.fillText(k, 40, y);
           x.fillStyle = '#A79E90'; x.font = '400 28px ' + SANS; x.textAlign = 'right'; x.fillText(tm, w - 40, y); x.textAlign = 'left';
         });
         x.fillStyle = '#6F675D'; x.font = '500 22px ' + SANS; x.textAlign = 'center'; x.fillText('Example calls', w / 2, h - 60);
@@ -1060,70 +1036,69 @@
   function auditLaptop(x, w, h, time) {
     const T = reduce ? 27 : time % 30, ch = Math.min(5, Math.floor(T / 5)), lt = T - ch * 5;
     const ringing = ch === 0 && lt > 0.5 && lt < 4.6 && ((lt - 0.5) % 2) < 1.5;
-    const job = Math.round(nums.value * nums.rate / 100);
     {
       const P = 80;
       x.fillStyle = '#161310'; x.fillRect(0, 0, w, h);
       x.textAlign = 'left'; x.textBaseline = 'alphabetic';
-      x.fillStyle = '#A79E90'; x.font = '600 28px ' + SANS; spaced(x, 5); x.fillText('OPS AUDIT · ' + String(ch + 1).padStart(2, '0') + ' / 06', P, 86);
-      x.textAlign = 'right'; x.fillText('TWO WEEKS ON YOUR LINE', w - P, 86); x.textAlign = 'left'; spaced(x, 0);
+      x.fillStyle = '#A79E90'; x.font = '600 28px ' + SANS; spaced(x, 5); x.fillText('HOW THE WORK MOVES · ' + String(ch + 1).padStart(2, '0') + ' / 06', P, 86);
+      x.textAlign = 'right'; x.fillText('AN EXAMPLE COMPANY', w - P, 86); x.textAlign = 'left'; spaced(x, 0);
       const fade = reduce ? 1 : Math.min(1, lt * 3, (5 - lt) * 3);
       x.globalAlpha = fade;
       x.fillStyle = '#ECE6DA'; x.font = '300 84px ' + SERIF; x.fillText(RIG_CH[ch][0], P, 200);
       x.fillStyle = '#A79E90'; x.font = '400 36px ' + SANS; x.fillText(RIG_CH[ch][1], P, 256);
       const top = 320, L = P, R = w - P;
-      if (ch === 0 || ch === 1) {
-        const rows = [[rigClock(time), ch === 0 ? (ringing ? 'Ringing…' : 'Ringing') : 'Missed · after hours', ch === 1 ? '−' + money(job) : ''],
-          ['8:12 PM', 'Missed · rang out', '−' + money(job)], ['4:30 PM', 'Answered', ''], ['12:05 PM', 'Missed · voicemail, no callback', '−' + money(job)]];
-        rows.forEach(([tm, what, cost], i) => {
-          const y = top + 40 + i * 92;
-          x.fillStyle = '#2A2622'; x.fillRect(L, y + 34, R - L, 2);
-          x.fillStyle = '#A79E90'; x.font = '500 32px ' + SANS; x.fillText(tm, L, y);
-          x.fillStyle = /^Missed/.test(what) ? '#ECE6DA' : /^Ring/.test(what) ? '#ECE6DA' : '#8BE8A6'; x.font = '600 38px ' + SANS; x.fillText(what, L + 230, y);
-          if (cost) { x.fillStyle = '#ECE6DA'; x.font = '500 36px ' + SANS; x.textAlign = 'right'; x.fillText(cost, R, y); x.textAlign = 'left'; }
+      // a ruled list: [left, middle, right], drawn in from the top
+      const list = (rows, cols, step) => rows.forEach((r, i) => {
+        if (!reduce && lt < 0.3 + i * 0.45) return;
+        const y = top + 40 + i * (step || 92);
+        x.fillStyle = '#2A2622'; x.fillRect(L, y + 34, R - L, 2);
+        x.fillStyle = '#A79E90'; x.font = '500 32px ' + SANS; x.fillText(r[0], L, y);
+        x.fillStyle = '#ECE6DA'; x.font = '600 36px ' + SANS; x.fillText(r[1], L + cols, y, R - L - cols - 330);
+        if (r[2]) { x.fillStyle = r[3] || '#ECE6DA'; x.font = '500 32px ' + SANS; x.textAlign = 'right'; x.fillText(r[2], R, y); x.textAlign = 'left'; }
+      });
+      const foot = t => { x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.textAlign = 'right'; x.fillText(t, R, h - 34); x.textAlign = 'left'; };
+      if (ch === 0) {
+        list([[rigClock(time), 'Call · new customer', ringing ? 'Ringing…' : 'Ringing'], ['8:12 PM', 'Website form · patio quote', 'In an inbox'],
+          ['4:30 PM', 'Text to the owner’s cell', 'Not logged'], ['12:05 PM', 'Call · existing customer', 'Answered', '#8BE8A6']], 230);
+        foot('Example requests');
+      } else if (ch === 1) {
+        // the office whiteboard: the week, by crew
+        const days = ['MON', 'TUE', 'WED', 'THU', 'FRI'], cw = (R - L) / 5;
+        x.fillStyle = '#ECE6DA'; x.fillRect(L, top + 10, R - L, h - top - 90);
+        days.forEach((d, i) => {
+          x.fillStyle = '#6F675D'; x.font = '600 24px ' + SANS; x.fillText(d, L + i * cw + 24, top + 54);
+          if (i) { x.fillStyle = '#C9C0B2'; x.fillRect(L + i * cw, top + 24, 2, h - top - 118); }
         });
-        if (ch === 1) { x.fillStyle = '#6F675D'; x.font = '500 26px ' + SANS; x.fillText('Each miss: ' + money(nums.value) + ' job × ' + nums.rate + '% that would have booked = ' + money(job), L, h - 60); }
+        const notes = [[0, 0, 'Patio · Crew A'], [1, 1, 'Walkway · Crew B'], [2, 0, 'Estimate visit'], [3, 1, 'Patio · ??'], [3, 0, 'Wall · Crew A'], [4, 2, 'Call back Mrs. —']];
+        notes.forEach(([d, r, t], k) => {
+          if (!reduce && lt < 0.3 + k * 0.35) return;
+          const nx = L + d * cw + 16, ny = top + 84 + r * 104;
+          x.fillStyle = k % 2 ? '#E3C06B' : '#D9A066'; x.fillRect(nx, ny, cw - 32, 80);
+          x.fillStyle = '#1C1917'; x.font = '600 26px ' + SANS; x.fillText(t, nx + 14, ny + 50, cw - 60);
+        });
+        foot('Example board');
       } else if (ch === 2) {
-        const days = 14, bw = (R - L) / days, k = reduce ? 1 : Math.min(1, lt / 3.4);
-        for (let d = 0; d < days; d++) {
-          if (d / days > k) break;
-          const ans = 5 + ((d * 7) % 5), mis = 1 + ((d * 5) % 4) + (d % 7 > 4 ? 2 : 0), base = h - 120, u = 30;
-          x.fillStyle = '#3a4a3f'; x.fillRect(L + d * bw + 8, base - ans * u, bw - 16, ans * u);
-          x.fillStyle = '#ECE6DA'; x.fillRect(L + d * bw + 8, base - ans * u - mis * u, bw - 16, mis * u);
-          x.fillStyle = '#6F675D'; x.font = '500 22px ' + SANS; x.textAlign = 'center'; x.fillText('D' + (d + 1), L + d * bw + bw / 2, base + 36); x.textAlign = 'left';
-        }
-        x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.textAlign = 'right'; x.fillText('Answered · Missed · Example figures', R, h - 34); x.textAlign = 'left';
+        list([['Patio, back yard', 'Sent 41 days ago', 'No follow-up'], ['Driveway reseal', 'Sent 33 days ago', 'No follow-up'],
+          ['Retaining wall', 'Sent 27 days ago', 'One text, then nothing'], ['Walkway', 'Sent 19 days ago', 'No follow-up']], 380);
+        foot('Example estimates');
       } else if (ch === 3) {
-        const rows = [['Day 3 · 9:52 PM', 'Mystery call placed'], ['Rang 6 times', 'No answer, no voicemail'], ['Callback', lt > 2.5 ? 'None by morning' : 'Waiting…']];
-        rows.forEach(([a, b], i) => {
-          const y = top + 60 + i * 110;
-          x.fillStyle = '#2A2622'; x.fillRect(L, y + 40, R - L, 2);
-          x.fillStyle = '#A79E90'; x.font = '500 34px ' + SANS; x.fillText(a, L, y);
-          x.fillStyle = i === 2 && lt > 2.5 ? '#ECE6DA' : '#ECE6DA'; x.font = '600 40px ' + SANS; x.fillText(b, L + 420, y);
-        });
-        x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.textAlign = 'right'; x.fillText('Example', R, h - 34); x.textAlign = 'left';
+        list([['Mon 9:10 AM', 'Call · “Any update on my quote?”'], ['Wed 2:45 PM', 'Call · “Still waiting to hear back”'],
+          ['Fri 11:20 AM', 'Call · “Should I call someone else?”'], ['Status', lt > 2.5 ? 'Nobody’s sure who has it' : 'Checking…']], 300, 104);
+        foot('Example');
       } else if (ch === 4) {
-        const rows = [['Patio, back yard', '41 days', 'No follow-up'], ['Driveway reseal', '33 days', 'No follow-up'], ['Retaining wall', '27 days', 'One text, then nothing'], ['Walkway', '19 days', 'No follow-up']];
-        rows.forEach(([a, b, c], i) => {
-          if (!reduce && lt < 0.4 + i * 0.5) return;
-          const y = top + 40 + i * 92;
-          x.fillStyle = '#2A2622'; x.fillRect(L, y + 34, R - L, 2);
-          x.fillStyle = '#ECE6DA'; x.font = '500 36px ' + SANS; x.fillText(a, L, y);
-          x.fillStyle = '#A79E90'; x.font = '500 32px ' + SANS; x.fillText(b, L + 560, y);
-          x.fillStyle = '#ECE6DA'; x.font = '600 32px ' + SANS; x.textAlign = 'right'; x.fillText(c, R, y); x.textAlign = 'left';
-        });
-        x.fillStyle = '#6F675D'; x.font = '500 24px ' + SANS; x.textAlign = 'right'; x.fillText('Example estimates', R, h - 34); x.textAlign = 'left';
+        list([['Jobs finished', '“Six? Maybe seven.”'], ['Estimates out', '“Check with the office.”'],
+          ['New customers', '“The busy kind of week.”'], ['Reviews', '“Not sure anybody asked.”']], 380);
+        foot('Example answers');
       } else {
-        x.fillStyle = '#A79E90'; x.font = '600 26px ' + SANS; spaced(x, 4); x.fillText('TOTAL QUANTIFIED LOSS · YOUR ROUGH ESTIMATE', L, top + 40); spaced(x, 0);
-        x.fillStyle = '#8BE8A6'; x.font = '300 132px ' + SERIF; x.fillText(money(loss()) + ' a year', L, top + 180);
-        x.fillStyle = '#A79E90'; x.font = '400 30px ' + SANS; x.fillText(mathLine() + '. Rough estimate from your inputs; the audit measures the real number.', L, top + 240, R - L);
-        const sc = [['Calls answered', 'Leaking', '#E07A5F'], ['Speed to lead', 'Watch', '#E3C06B'], ['Estimate follow-up', 'Leaking', '#E07A5F']];
-        sc.forEach(([a, b, c], i) => {
-          const X = L + i * (R - L) / 3, y = h - 110;
-          x.fillStyle = c; x.beginPath(); x.arc(X + 12, y - 12, 11, 0, 6.283); x.fill();
-          x.fillStyle = '#ECE6DA'; x.font = '500 32px ' + SANS; x.fillText(a, X + 36, y);
-          x.fillStyle = c; x.font = '600 26px ' + SANS; x.fillText(b, X + 36, y + 40);
+        const areas = ['Customer intake', 'Scheduling', 'Estimates and follow-up', 'Customer updates', 'Monday numbers'];
+        areas.forEach((a, i) => {
+          if (!reduce && lt < 0.3 + i * 0.3) return;
+          const y = top + 40 + i * 84, pick = i === 2 && (reduce || lt > 2.2);
+          x.fillStyle = '#2A2622'; x.fillRect(L, y + 30, R - L, 2);
+          x.fillStyle = pick ? '#8BE8A6' : '#ECE6DA'; x.font = (pick ? '600 ' : '500 ') + '38px ' + SANS; x.fillText(a, L, y);
+          if (pick) { x.fillStyle = '#8BE8A6'; x.font = '600 30px ' + SANS; x.textAlign = 'right'; x.fillText('Start here', R, y); x.textAlign = 'left'; }
         });
+        foot('Example');
       }
       x.globalAlpha = 1;
       // chapter progress along the bottom edge
@@ -1133,21 +1108,20 @@
   function drawRig(time) {
     if (!RIG.shown) return;
     const T = reduce ? 27 : time % 30, ch = Math.min(5, Math.floor(T / 5)), lt = T - ch * 5;
-    const ringing = ch === 0 && lt > 0.5 && lt < 4.6 && ((lt - 0.5) % 2) < 1.5;
-    const job = Math.round(nums.value * nums.rate / 100);
+    const ringing = rigRings(ch) && lt > 0.5 && lt < 4.6 && ((lt - 0.5) % 2) < 1.5;
     auditPhone(RIG.phone.ctx, RIG.phone.c.width, RIG.phone.c.height, time); RIG.phone.tex.needsUpdate = true;
     auditLaptop(RIG.laptop.ctx, RIG.laptop.c.width, RIG.laptop.c.height, time); RIG.laptop.tex.needsUpdate = true;
     // ---- the cable: the call runs from the phone to the laptop while it rings ----
     RIG.pulses.forEach((s, k) => {
-      const run = (ch === 0 && lt > 0.5) || ch === 3;
+      const run = rigRings(ch) && lt > 0.5;
       const u = ((T * 0.55) + k / 3) % 1;
       if (run && !reduce) { RIG.curve.getPoint(u, s.position); s.material.opacity = 0.95 * Math.sin(u * Math.PI); }
       else s.material.opacity = 0;
     });
     RIG.ring.material.opacity = reduce ? 0 : ringing ? 0.35 + 0.35 * Math.abs(Math.sin(time * 14)) : 0;
-    const burst = ch === 0 ? Math.floor((lt - 0.5) / 2) : -1;
+    const burst = rigRings(ch) ? ch * 10 + Math.floor((lt - 0.5) / 2) : -1;
     if (ringing && burst !== RIG.rang && Math.abs(p - STOPS[4].t) < 0.06) { RIG.rang = burst; ringTone(1.5, 0.05); }
-    if (ch !== 0) RIG.rang = -1;
+    if (!rigRings(ch)) RIG.rang = -1;
   }
 
   // ---------- Labels over each stop ----------
@@ -1171,12 +1145,12 @@
     L.tex.needsUpdate = true;
   }
   makeLabel(0, 'GREENVILLE, SC', 'Julian’s studio', '#D9A066', 10.2);
-  makeLabel(1, 'BRAND STUDIO', 'Get seen', '#ECE6DA', 13.4);
-  makeLabel(2, 'BRAND STUDIO', 'Get chosen', '#ECE6DA', 13.6);
-  makeLabel(3, 'BRAND STUDIO', 'Build it', '#ECE6DA', 7.5);
-  makeLabel(4, 'SYSTEMS', 'Ops Audit', '#ECE6DA', 10.5);
-  makeLabel(5, 'SYSTEMS', 'System Install', '#8BE8A6', 10.5);
-  makeLabel(6, 'SYSTEMS', 'Operating Partner', '#ECE6DA', 10.5);
+  makeLabel(1, 'CREATIVE STUDIO', 'Get seen', '#ECE6DA', 13.4);
+  makeLabel(2, 'CREATIVE STUDIO', 'Get chosen', '#ECE6DA', 13.6);
+  makeLabel(3, 'BUSINESS SYSTEMS', 'What I build', '#ECE6DA', 7.5);
+  makeLabel(4, 'BUSINESS SYSTEMS', 'Understand', '#ECE6DA', 10.5);
+  makeLabel(5, 'BUSINESS SYSTEMS', 'Design & build', '#8BE8A6', 10.5);
+  makeLabel(6, 'BUSINESS SYSTEMS', 'Improve', '#ECE6DA', 10.5);
 
   function drawStatic() { labels.forEach(drawLabel); }
   drawStatic();
@@ -1184,7 +1158,7 @@
     Promise.all([document.fonts.load('italic 300 92px Fraunces'), document.fonts.load('600 34px "Hanken Grotesk"')]).then(drawStatic, () => {});
   }
 
-  // ---------- Calls on the road ----------
+  // ---------- Work on the road ----------
   const LN = 80;
   const leads = [];
   const lp = new Float32Array(LN * 3), la = new Float32Array(LN), lc = new Float32Array(LN * 3), lsz = new Float32Array(LN);
@@ -1312,7 +1286,7 @@
   // the walking city (js/city.js) borrows the scene and takes the camera while it runs
   const api = window.JPAXWorld = { THREE, scene, camera, renderer, canvas, loadModel, glow, canvasTex, COL, CITY, CITY_ROAD, terrainH,
     STOPS, walking: false, walkTick: null, inside: null, insideTick: null, resize: null, goTo: i => goTo(i), reduce,
-    numbers: () => ({ ...nums, loss: loss(), math: mathLine(), entered }), money, calcHTML, bindCalc,
+    money,
     on: (n, f) => (bus[n] = bus[n] || []).push(f), emit, lowered: false, setLowered: on => setLowered(on), audit: { phone: auditPhone, laptop: auditLaptop, ring: ringTone } };
 
   // ---------- Resize ----------
@@ -1343,7 +1317,8 @@
   // on wide screens the panel sits left, so some stops aim off-center (fx, along the landmark)
   const FOCUS_WIDE = SITES.map(s => new THREE.Vector3(s.x + Math.cos(s.facing) * (s.fx || 0), s.focusY, s.z - Math.sin(s.facing) * (s.fx || 0)));
   const legend = document.getElementById('legend'), legendText = document.getElementById('legend-text');
-  let installedShown = null, numsShown = -1, sev = 1;
+  let installedShown = null;
+  const sev = 1;   // the fog's weight; it used to follow the retired calculator
   let first = true, prev = performance.now(), frame = 0;
   const off = new THREE.Color(0x16120f), on = new THREE.Color(0xe8dcc2), wc = new THREE.Color();
 
@@ -1366,7 +1341,6 @@
 
     const installed = p >= INSTALL_T - 0.025;
     const clear = smooth(0.58, 0.93, p);
-    sev += (severity() - sev) * Math.min(1, dt * 2);
     scene.fog.density = 0.034 - 0.008 * smooth(0, 0.5, p) - 0.0205 * clear + 0.005 * (sev - 1) * (1 - clear);
     leadMat.uniforms.uDensity.value = scene.fog.density;
     sky.material.uniforms.uClear.value = clear;
@@ -1412,8 +1386,8 @@
     CHOSEN.scale.setScalar(camera.aspect < 0.9 ? 0.34 : 1);
     if (frame % 3 === 0) { builderNear(Math.abs(p - STOPS[3].t) < 0.09); drawBuild(time); }
 
-    // the shop: before the install its phone rings out and the calls fade before they reach it;
-    // at the install stop the same shop wires up, and every call lands
+    // the shop: before the system some of the work fades before it reaches it;
+    // at the design-and-build stop the same shop wires up, and the work lands
     SHOP.lit += ((installed ? 1 : 0) - SHOP.lit) * (1 - Math.exp(-dt * 1.6));
     if (SHOP.wired) {
       for (const u of SHOP.wired.fades) u.value = SHOP.lit;
@@ -1465,12 +1439,12 @@
     leadGeo.attributes.position.needsUpdate = true; leadGeo.attributes.aAlpha.needsUpdate = true;
     leadGeo.attributes.aColor.needsUpdate = true; leadGeo.attributes.aSize.needsUpdate = true;
 
-    if (installed !== installedShown || numsVersion !== numsShown) {
-      if (installed !== installedShown && installedShown !== null) emit('installed', installed);
-      installedShown = installed; numsShown = numsVersion;
+    if (installed !== installedShown) {
+      if (installedShown !== null) emit('installed', installed);
+      installedShown = installed;
       legend.classList.toggle('caught', installed);
-      legendText.textContent = installed ? 'Calls on the road. With the system in, every one gets answered.'
-        : 'Calls on the road. At ' + (entered ? 'your' : 'typical') + ' numbers, about ' + money(loss()) + ' a year drifts off into the fog.';
+      legendText.textContent = installed ? 'Work on the road. With the system in, it lands where it should.'
+        : 'Work on the road. Before the system, some of it drifts off into the fog.';
     }
 
     // labels fade with distance

@@ -3,7 +3,7 @@
   // Each room is its own small scene. While you're in one, world.js hands it the renderer and the camera.
   // You stand at a few set places, drag to look around, and click the green lights for the story.
   const W = window.JPAXWorld;
-  const BOOK = 'https://jpaxmedia.com/ops-audit?lane=systems#book';
+  const BOOK = 'https://jpaxmedia.com/start?lane=systems#book';
   const FILMS = [
     { id: 'brandfilm', name: 'Brand film', by: 'JPAX Video Studio' },
     { id: 'vs', name: 'Video Studio promo', by: 'JPAX' },
@@ -35,11 +35,11 @@
           body: 'Graphic design, photography and video came first. Then websites, apps, and the systems behind them.' },
         note: { label: 'The note', julian: true, eyebrow: 'From Julian', h: 'Nothing leaves <em>until I’ve seen it.</em>',
           body: 'I direct every frame. AI does the heavy lifting underneath, never the judgment.' },
-        monitors: { label: 'On the monitors', eyebrow: 'Brand Studio · Video Studio', h: 'Two films, <em>two shapes.</em>',
+        monitors: { label: 'On the monitors', eyebrow: 'Creative Studio · Video Studio', h: 'Two films, <em>two shapes.</em>',
           body: 'On the left, the Video Studio’s own promo. On the right, a brand film. Each one leaves here twice: wide for screens, tall for phones.',
           offers: [['Edited', 'from $1,200'], ['Animated', 'from $2,500'], ['Filmed', 'from $3,500'], ['Monthly', 'from $2,500/mo']],
           link: ['See the Video Studio', 'https://jpaxmedia.com/video-studio'] },
-        gear: { label: 'The gear', eyebrow: 'Brand Studio · Filmed', h: 'When the project <em>needs a shoot.</em>',
+        gear: { label: 'The gear', eyebrow: 'Creative Studio · Filmed', h: 'When the project <em>needs a shoot.</em>',
           body: 'Not every film needs one. Some are animated, some are cut from footage you already have. When a project calls for filming, I pack this up, film the work on site, then cut it at this desk.',
           offers: [['Video Studio, filmed', 'from $3,500 per video']] },
         band: { label: '27 Birds, live', eyebrow: 'Client work · 27 Birds', h: 'Shot from <em>the front of the room.</em>',
@@ -52,24 +52,23 @@
       }
     },
     cabin: {
-      name: 'JPAX · Ops Audit',
+      name: 'JPAX · The discovery room',
       spots: {
-        explainer: { label: 'The explainer', eyebrow: 'Ops Audit · How it works', h: 'Two weeks on your line, <em>in six steps.</em>',
-          body: 'The big screen mirrors the laptop on the desk. A call comes in and nobody picks up. Two weeks of calls add up. I make one after-hours mystery call and time the callback. The estimates nobody chased turn up. Then your report card: the money math and a 90-day roadmap.',
-          offers: [['Ops Audit', '$2,000 flat']], note: 'Credited toward the install if you move forward.',
-          small: 'The calls and estimates on screen are examples. The report card uses your numbers.', primary: ['Book an Ops Audit', BOOK] },
-        phone: { label: 'The phone', eyebrow: 'Ops Audit · What gets tracked', h: 'Every call to your line, <em>logged.</em>',
-          body: 'For two weeks your business line runs through call tracking. The phone is wired to the laptop: when it rings, the call runs down the cable and lands in the log as answered, missed or after hours. Every miss gets a dollar figure.',
-          small: 'The calls on the phone are an example night.' },
-        report: { label: 'Your report card', eyebrow: 'Ops Audit · Report card', h: 'Your money math, <em>roughed in.</em>',
-          body: 'The card on the board is built from your numbers. Change them here and watch it update.', calc: true,
-          primary: ['Book an Ops Audit', BOOK] },
-        schedule: { label: 'Two weeks', eyebrow: 'Ops Audit · How it runs', h: 'About an hour <em>of your time.</em>',
-          body: 'The board has the days. Your part is the kickoff and the walkthrough, plus access to your phone line, Google profile and site. Everything in between runs without you.',
-          offers: [['Ops Audit', '$2,000 flat']] },
-        view: { label: 'The view', eyebrow: 'Out the window', h: 'Most owners don’t have a demand problem. <em>They have a handoff problem.</em>',
-          body: 'Two weeks on one phone line shows it: where customers reach you, and where their calls slip off into the night.',
-          primary: ['Book an Ops Audit', BOOK] }
+        explainer: { label: 'How the work moves', eyebrow: 'Business Systems · Understand', h: 'How the work moves, <em>in six steps.</em>',
+          body: 'The big screen mirrors the laptop on the desk. A request comes in and lands wherever it lands. The week lives on one whiteboard. The estimate goes out and nobody owns the follow-up. The customer calls again to ask where things stand. Monday, you ask around. Then the one bottleneck worth fixing first.',
+          small: 'Everything on these screens is an example company.', primary: ['Discuss your project', BOOK] },
+        phone: { label: 'The phone', eyebrow: 'Business Systems · Where it comes in', h: 'A call, a form, <em>a text.</em>',
+          body: 'Work reaches a growing company from everywhere: the main line, the website, the owner’s cell. The phone is wired to the laptop because the first question is always the same: where does each request land, and who has it next?',
+          small: 'The calls and messages on the phone are examples.' },
+        report: { label: 'What we look at', eyebrow: 'Business Systems · The first conversation', h: 'You leave with <em>where I’d start.</em>',
+          body: 'We talk through how the work moves: intake, scheduling, estimates, follow-up, the jobs themselves, what customers hear, and the numbers you check on Monday. You get my honest read on the one bottleneck worth fixing first, and whether it needs a deeper look or goes straight to a proposal.',
+          offers: [['Discovery conversation', 'Free · about 30 minutes']], primary: ['Discuss your project', BOOK] },
+        schedule: { label: 'How it starts', eyebrow: 'Business Systems · How it starts', h: 'Free to start. <em>Scoped in writing.</em>',
+          body: 'I reply within one business day. We talk for about 30 minutes, free. If the problem needs a deeper look, I propose an Operations Diagnostic priced to the scope. Most projects don’t need one. Then you get a written proposal with the scope, the price, and the support.',
+          offers: [['Discovery conversation', 'Free'], ['Operations Diagnostic', 'Optional · priced to the scope']], note: 'A diagnostic is credited to the build if you go ahead.' },
+        view: { label: 'The view', eyebrow: 'Out the window', h: 'The business didn’t break. <em>It outgrew its tools.</em>',
+          body: 'From a few people to a few crews, the way work comes in, gets scheduled, quoted and followed up usually doesn’t grow with it. Somebody ends up holding it together with a whiteboard and their phone. There’s a better way.',
+          primary: ['Discuss your project', BOOK] }
       }
     },
     workshop: {
@@ -84,9 +83,9 @@
         jupiter: { label: 'Jupiter', eyebrow: 'JPAX · The system I run on', h: 'My whole business, <em>one cockpit.</em>',
           body: 'Jupiter holds every client, job, invoice and date in one place. Each client gets a portal scoped to their own work. Nova, the agent inside it, drafts the next step, and nothing runs until I approve it. Every action is logged. The planetarium up the hill shows it properly.',
           small: 'Shown on example data and phantom clients.', link: ['See Jupiter', 'https://jpaxmedia.com/jupiter'] },
-        service: { label: 'Your app', eyebrow: 'Brand Studio · Custom app builds', h: 'Built around <em>how you work.</em>',
+        service: { label: 'Your app', eyebrow: 'Business Systems · Custom apps', h: 'Built around <em>how you work.</em>',
           body: 'Quoting tools, customer portals, dashboards, visualizers. You show me how the business actually runs. I scope what the tool has to do for your crew and your customers, then build it and test it on real work. When it ships, the code and the accounts are yours.',
-          offers: [['Custom app builds', 'from $8,000']], primary: ['Ask about an app', 'https://jpaxmedia.com/ops-audit?interest=app#book'] }
+          offers: [['Custom app builds', 'Quoted per project']], primary: ['Discuss your project', 'https://jpaxmedia.com/start?interest=app#book'] }
       }
     },
     storefront: {
@@ -107,10 +106,10 @@
         'site-bats': { label: 'Bats Reacts', eyebrow: 'My channel', h: 'Movie news, <em>actual takes.</em>',
           body: 'The home for Bats Reacts: the latest videos, reviews and fandom debates, linked out to YouTube and Facebook.',
           link: ['Visit batsreacts.com', 'https://batsreacts.com'] },
-        'site-jpax': { label: 'JPAX Media', eyebrow: 'My own site', h: 'Bring them in. <em>Catch the money.</em>',
-          body: 'The studio’s own site: the Brand Studio route, the Ops Audit, and the work.',
+        'site-jpax': { label: 'JPAX Media', eyebrow: 'My own site', h: 'Your business grew. <em>Your systems should too.</em>',
+          body: 'The studio’s own site: Business Systems, the Creative Studio, and the work.',
           link: ['Visit jpaxmedia.com', 'https://jpaxmedia.com'] },
-        'web-service': { label: 'Website creation', eyebrow: 'Brand Studio · Websites', h: 'People look you up. <em>Make them call.</em>',
+        'web-service': { label: 'Website creation', eyebrow: 'Creative Studio · Websites', h: 'People look you up. <em>Make them call.</em>',
           body: 'A custom site built around the jobs you want more of. Fast on a phone, easy to book from, written to sound like you. Your domain, your accounts. After launch, one real person keeps it updated, secure and backed up.',
           offers: [['Website creation', 'from $3,500'], ['Web management', 'from $400/mo']], link: ['Walk the Studio route', 'https://jpaxmedia.com/studio'] },
         traffic: { label: '1,706 visitors', eyebrow: 'Client work · Southern Pavers', h: '1,706 visitors, <em>counted.</em>',
@@ -125,7 +124,7 @@
           body: 'Jupiter in the middle, every client in orbit around it. The threads of light are the work moving: a client sends something in, Nova drafts the next step, I approve it, and it goes back out to their portal, logged.',
           small: 'The clients in orbit are phantoms, not real businesses.' },
         'jup-what': { label: 'What it is', eyebrow: 'Jupiter · What it is', h: 'My whole business, <em>one cockpit.</em>',
-          body: 'Every client, job, invoice, file and date in one place, with Nova watching all of it. It’s what I open every morning, and every install I build runs on the same infrastructure.',
+          body: 'Every client, job, invoice, file and date in one place, with Nova watching all of it. It’s what I open every morning. It isn’t for sale, and your system won’t depend on it.',
           small: 'The screens show example data.', link: ['See Jupiter', 'https://jpaxmedia.com/jupiter'] },
         'jup-how': { label: 'With clients', eyebrow: 'Jupiter · How it works with clients', h: 'Each client sees <em>only their own.</em>',
           body: 'Each client gets a portal scoped to their work: their project, files, messages and invoices. They send something in, it lands in my cockpit, and the answer goes back to their portal.',
@@ -141,17 +140,17 @@
     hall: {
       name: 'The handoff room',
       spots: {
-        dashboard: { label: 'The dashboard', eyebrow: 'Systems · System Install', h: 'Every call, lead, job and review <em>on one screen.</em>',
-          body: 'The one screen the install hands you. Calls, leads, jobs and reviews come in live, so the day reads at a glance.',
-          offers: [['System Install', 'from $12,000']], small: 'The screen shows example figures.' },
-        scorecard: { label: 'The scorecard', eyebrow: 'Systems · Operating Partner', h: 'Calls, leads, reviews, <em>every month.</em>',
-          body: 'Plus the one change made to the system that month, and why, from real call transcripts.',
+        dashboard: { label: 'The owner view', eyebrow: 'Business Systems · One example', h: 'One kind of <em>owner view.</em>',
+          body: 'What a home-services system might end with: new inquiries, estimates, the schedule and reviews on one screen, so Monday morning reads at a glance. Every system is scoped to the business it’s built for, and many don’t look like this at all.',
+          offers: [['Business Systems project', 'Quoted per project']], small: 'Made-up business. The screen shows example figures.' },
+        scorecard: { label: 'The scorecard', eyebrow: 'Business Systems · Improve', h: 'The numbers it tracks, <em>every month.</em>',
+          body: 'As your Operating Partner, I keep the system running inside a written support boundary, ship one improvement a month, tuned from real usage, and send a scorecard of the numbers it actually tracks.',
           offers: [['Operating Partner', 'from $1,500/mo']], small: 'Example figures.' },
-        seat: { label: 'The seat', eyebrow: 'The seat', h: 'I don’t work for <em>your competitors.</em>',
-          body: 'The seat follows your trucks: your real service area, not city lines. While it’s yours, nobody else in your trade gets a system from me there.' },
-        table: { label: 'The handoff', eyebrow: 'The handoff', h: 'You own <em>everything we install.</em>',
-          body: 'Your system, your numbers, your accounts, your website, your data. An hour of training for you and your office, then 30 days of tuning.',
-          primary: ['Book an Ops Audit', BOOK] }
+        seat: { label: 'Kept private', eyebrow: 'The ground rules', h: 'Your business <em>stays private.</em>',
+          body: 'What I learn about your company is never shared with or used for anyone else.' },
+        table: { label: 'The handoff', eyebrow: 'The handoff', h: 'You own <em>what we build.</em>',
+          body: 'Your accounts, your data, your system. I train you and your team before it’s handed over, and support runs inside a written boundary, so you know what’s covered and what counts as a new phase.',
+          primary: ['Discuss your project', BOOK] }
       }
     },
     pavers: {
@@ -159,11 +158,11 @@
       spots: {
         explainer: { label: 'The explainer', eyebrow: 'Client work · Southern Pavers', h: 'See the patio <em>before it’s dug.</em>',
           body: 'The explainer for the patio visualizer I built: a homeowner starts with a photo of their yard, makes the patio theirs, and slides between before and after. Then Southern Pavers gets a clean plan. 54 people have opened it so far.',
-          offers: [['Custom app builds', 'from $8,000'], ['Video Studio, animated', 'from $2,500']], link: ['Read the Southern Pavers story', 'https://jpaxmedia.com/work/southern-pavers'] },
+          offers: [['Custom app builds', 'Quoted per project'], ['Video Studio, animated', 'from $2,500']], link: ['Read the Southern Pavers story', 'https://jpaxmedia.com/work/southern-pavers'] },
         ad: { label: '“3 Mistakes”', eyebrow: 'Client work · Southern Pavers', h: 'One video. <em>58 conversations.</em>',
           body: '“3 Mistakes”: a video I planned, scripted, shot, and still run. $8.15 in ad spend per conversation, under $500 in total.',
           small: 'Meta figures through Sept 25, 2026. Customer outcomes reported by Southern Pavers.', link: ['Read the Southern Pavers story', 'https://jpaxmedia.com/work/southern-pavers'] },
-        onjob: { label: 'On the job', eyebrow: 'Brand Studio · Video Studio', h: 'Edited and <em>filmed.</em>',
+        onjob: { label: 'On the job', eyebrow: 'Creative Studio · Video Studio', h: 'Edited and <em>filmed.</em>',
           body: 'Phone footage from their jobs, cut down and captioned, and my drone over the work.',
           offers: [['Video Studio, edited', 'from $1,200'], ['Video Studio, filmed', 'from $3,500']] },
         numbers: { label: 'The numbers', eyebrow: 'Client work · Southern Pavers', h: 'Counted, <em>not guessed.</em>',
@@ -217,7 +216,7 @@
     cinema: {
       name: 'The Video Studio cinema',
       spots: {
-        screen: { label: 'Pick a film', eyebrow: 'Brand Studio · Video Studio', h: 'Nineteen films. <em>Your pick.</em>',
+        screen: { label: 'Pick a film', eyebrow: 'Creative Studio · Video Studio', h: 'Nineteen films. <em>Your pick.</em>',
           body: 'Five for Southern Pavers, seven for 27 Birds (their campaign ads, a show promo and four songs I filmed at their shows), the Apex Trophy Expeditions website walked through and the booking system I’m building for them, two from the Video Studio itself, a tour of Jupiter recorded on phantom clients, and Ember Coffee, a sample made to show what animation can do.', films: true,
           link: ['See the Video Studio', 'https://jpaxmedia.com/video-studio'] },
         booth: { label: 'Monthly', eyebrow: 'Video Studio · Monthly', h: 'One main film and <em>three short cuts</em> every month.',
@@ -266,8 +265,8 @@
   const ease = v => v <= 0 ? 0 : v >= 1 ? 1 : v * v * (3 - 2 * v);
   function rrect(x, X, Y, w, h, r) { x.beginPath(); x.moveTo(X + r, Y); x.arcTo(X + w, Y, X + w, Y + h, r); x.arcTo(X + w, Y + h, X, Y + h, r); x.arcTo(X, Y + h, X, Y, r); x.arcTo(X, Y, X + w, Y, r); x.closePath(); }
   function tap(x, X, Y, p) { if (p <= 0 || p >= 1) return; x.strokeStyle = 'rgba(46,125,79,' + (1 - p) + ')'; x.lineWidth = 4; x.beginPath(); x.arc(X, Y, 10 + p * 46, 0, 6.283); x.stroke(); }
-  const FEED = ['Missed call · texted back in 34 seconds', 'New lead from the website · booked Thu 10:00', 'Estimate follow-up · day 3 sent', 'New 5-star review on Google',
-    'After-hours call · answered and booked', 'Estimate follow-up · day 7 sent', 'Missed call · texted back in 41 seconds', 'Estimate won · job scheduled'];
+  const FEED = ['New request from the website · in the pipeline', 'Estimate follow-up · day 3 sent', 'Crew B moved to Thursday · customer notified', 'New 5-star review on Google',
+    'Customer checked their job status in the portal', 'Estimate follow-up · day 7 sent', 'Missed call · texted back', 'Estimate won · job scheduled'];
   const ANIMATED = new Set(['phone', 'dashboard']);
   const BOARD_PX = { phone: 512, dashboard: 1600, 'sp-numbers': 1200, 'apex-map': 1200 };
   const BOARDS = {
@@ -382,11 +381,11 @@
     dashboard: (x, w, h, t) => {
       t = t || 0;
       x.fillStyle = '#0C0B0A'; x.fillRect(0, 0, w, h);
-      spaced(x, 5); x.fillStyle = '#A79E90'; x.font = '500 22px ' + BODY; x.fillText('YOUR BUSINESS · ONE DASHBOARD · THIS MONTH', 60, 70); spaced(x, 0);
+      spaced(x, 5); x.fillStyle = '#A79E90'; x.font = '500 22px ' + BODY; x.fillText('AN OWNER VIEW · MADE-UP BUSINESS · THIS MONTH', 60, 70); spaced(x, 0);
       x.strokeStyle = '#6F675D'; x.lineWidth = 2; rrect(x, w - 280, 40, 220, 44, 22); x.stroke();
       x.fillStyle = '#A79E90'; x.font = '500 20px ' + BODY; x.textAlign = 'center'; x.fillText('Example figures', w - 170, 69); x.textAlign = 'left';
-      const tiles = [['Calls answered', '312', 'every one, day and night', '#8BE8A6'], ['Missed calls texted back', '41', 'average reply 38 seconds', '#ECE6DA'],
-        ['Estimates followed up', '57', 'day 1, 3, 7 and 14', '#ECE6DA'], ['New reviews', '18', '4.9 average on Google', '#ECE6DA']];
+      const tiles = [['New inquiries', '86', 'in one place, not five', '#8BE8A6'], ['Estimates followed up', '57', 'sent and tracked', '#ECE6DA'],
+        ['Jobs scheduled', '38', 'crews and dates in one view', '#ECE6DA'], ['New reviews', '18', '4.9 average on Google', '#ECE6DA']];
       const tw = (w - 120 - 3 * 24) / 4;
       tiles.forEach(([l, n, sub, col], i) => {
         const X = 60 + i * (tw + 24);
@@ -426,7 +425,7 @@
       x.fillStyle = '#ECE6DA'; x.fillRect(0, 0, w, h);
       spaced(x, 5); x.fillStyle = '#78716C'; x.font = '500 24px ' + BODY; x.fillText('OPERATING PARTNER · MONTHLY SCORECARD', P, 104); spaced(x, 0);
       x.fillStyle = '#1C1917'; x.font = '300 74px ' + DISPLAY; x.fillText('This month', P, 200);
-      [['Calls answered', '312'], ['Leads recovered', '41'], ['Reviews gained', '18']].forEach(([l, n], i) => {
+      [['Inquiries handled', '86'], ['Estimates followed up', '57'], ['Reviews gained', '18']].forEach(([l, n], i) => {
         const Y = 300 + i * 190;
         x.fillStyle = '#E7E1D8'; x.fillRect(P, Y, w - 2 * P, 2);
         x.fillStyle = '#78716C'; x.font = '500 28px ' + BODY; x.fillText(l, P, Y + 60);
@@ -435,7 +434,7 @@
       x.fillStyle = '#E7E1D8'; x.fillRect(P, 870, w - 2 * P, 2);
       x.fillStyle = '#78716C'; x.font = '500 26px ' + BODY; x.fillText('This month’s improvement', P, 930);
       x.fillStyle = '#1C1917'; x.font = '400 32px ' + BODY;
-      wrap(x, 'After-hours script retuned from real call transcripts.', w - 2 * P).forEach((l, i) => x.fillText(l, P, 985 + i * 42));
+      wrap(x, 'Estimate follow-up moved up to day 3, from how the team actually used it.', w - 2 * P).forEach((l, i) => x.fillText(l, P, 985 + i * 42));
       x.fillStyle = '#78716C'; x.font = 'italic 400 24px ' + BODY; x.fillText('Example figures', P, h - 110);
       x.font = '400 24px ' + BODY; x.fillText('JPAX Media LLC · There’s a better way.', P, h - 70);
     },
@@ -443,13 +442,12 @@
       const P = 80;
       x.fillStyle = '#161310'; x.fillRect(0, 0, w, h);
       x.strokeStyle = '#2A2622'; x.lineWidth = 4; x.strokeRect(2, 2, w - 4, h - 4);
-      spaced(x, 5); x.fillStyle = '#A79E90'; x.font = '500 26px ' + BODY; x.fillText('THE SEAT', P, 120); spaced(x, 0);
-      x.fillStyle = '#ECE6DA'; x.font = '300 96px ' + DISPLAY; x.fillText('One shop', P, 270);
-      x.fillStyle = '#8BE8A6'; x.font = 'italic 300 96px ' + DISPLAY; x.fillText('per trade,', P, 380);
-      x.fillStyle = '#ECE6DA'; x.font = '300 96px ' + DISPLAY; x.fillText('per market.', P, 490);
+      spaced(x, 5); x.fillStyle = '#A79E90'; x.font = '500 26px ' + BODY; x.fillText('THE GROUND RULES', P, 120); spaced(x, 0);
+      x.fillStyle = '#ECE6DA'; x.font = '300 96px ' + DISPLAY; x.fillText('Your business', P, 270);
+      x.fillStyle = '#8BE8A6'; x.font = 'italic 300 96px ' + DISPLAY; x.fillText('stays private.', P, 380);
       x.fillStyle = '#A79E90'; x.font = '400 36px ' + BODY;
-      wrap(x, 'I don’t work for your competitors. The seat follows your trucks: your real service area, not city lines.', w - 2 * P)
-        .forEach((l, i) => x.fillText(l, P, 640 + i * 52));
+      wrap(x, 'What I learn about your company is never shared with or used for anyone else.', w - 2 * P)
+        .forEach((l, i) => x.fillText(l, P, 530 + i * 52));
       x.fillStyle = '#6F675D'; x.font = '400 24px ' + BODY; x.fillText('JPAX Media LLC · There’s a better way.', P, h - 80);
     },
     'julian-note': (x, w, h) => {
@@ -462,40 +460,33 @@
       x.fillStyle = '#D9A066'; x.font = 'italic 300 48px ' + DISPLAY; x.fillText('Julian', 48, h - 70);
     },
     report: (x, w, h) => {
-      const n = W.numbers(), P = 72;
+      const P = 72;
       x.fillStyle = '#161310'; x.fillRect(0, 0, w, h);
       x.strokeStyle = '#2A2622'; x.lineWidth = 4; x.strokeRect(2, 2, w - 4, h - 4);
-      spaced(x, 5); x.fillStyle = '#A79E90'; x.font = '500 24px ' + BODY; x.fillText('OPS AUDIT · REPORT CARD', P, 100); spaced(x, 0);
-      x.fillStyle = '#ECE6DA'; x.font = '300 64px ' + DISPLAY; x.fillText('Your business', P, 186);
-      x.fillStyle = '#6F675D'; x.font = '400 24px ' + BODY;
-      x.fillText(n.entered ? 'An estimate from the numbers you entered' : 'An estimate at typical numbers. Enter yours.', P, 232);
-      x.fillStyle = '#2A2622'; x.fillRect(P, 270, w - 2 * P, 2);
-      spaced(x, 5); x.fillStyle = '#A79E90'; x.font = '500 22px ' + BODY; x.fillText('TOTAL QUANTIFIED LOSS · ESTIMATE', P, 330); spaced(x, 0);
-      x.fillStyle = '#8BE8A6'; let size = 150; x.font = '300 ' + size + 'px ' + DISPLAY;
-      const big = W.money(n.loss);
-      while (x.measureText(big).width > w - 2 * P && size > 60) { size -= 6; x.font = '300 ' + size + 'px ' + DISPLAY; }
-      x.fillText(big, P - 4, 330 + size * 0.95);
-      x.fillStyle = '#ECE6DA'; x.font = '400 30px ' + BODY; x.fillText('a year slipping off the road', P, 540);
-      x.fillStyle = '#A79E90'; x.font = '400 26px ' + BODY; x.fillText(n.math, P, 588);
-      x.fillStyle = '#2A2622'; x.fillRect(P, 632, w - 2 * P, 2);
-      spaced(x, 5); x.fillStyle = '#A79E90'; x.font = '500 22px ' + BODY; x.fillText('WHAT THE AUDIT MEASURES', P, 692); spaced(x, 0);
-      const items = ['Call-answer rate', 'Speed-to-lead', 'Follow-up', 'Review engine', 'Web presence', 'Lead sources and cost', 'Dead estimate pile', 'Missed-call patterns', 'Competitor gap', 'The rollup'];
+      spaced(x, 5); x.fillStyle = '#A79E90'; x.font = '500 24px ' + BODY; x.fillText('DISCOVERY · WHAT WE LOOK AT', P, 100); spaced(x, 0);
+      x.fillStyle = '#ECE6DA'; x.font = '300 64px ' + DISPLAY; x.fillText('How the work', P, 186);
+      x.fillStyle = '#8BE8A6'; x.font = 'italic 300 64px ' + DISPLAY; x.fillText('moves.', P, 258);
+      x.fillStyle = '#2A2622'; x.fillRect(P, 300, w - 2 * P, 2);
+      const items = ['Customer intake', 'Scheduling', 'Estimates', 'Follow-up', 'Job coordination', 'Customer updates', 'Monday numbers', 'The software you use'];
       items.forEach((it, i) => {
-        const col = i < 5 ? 0 : 1, row = i % 5, X = P + col * (w - 2 * P) / 2, Y = 750 + row * 54;
-        x.fillStyle = '#6F675D'; x.font = '500 22px ' + BODY; x.fillText(String(i + 1).padStart(2, '0'), X, Y);
-        x.fillStyle = '#ECE6DA'; x.font = '400 26px ' + BODY; x.fillText(it, X + 46, Y);
+        const Y = 372 + i * 66;
+        x.fillStyle = '#6F675D'; x.font = '500 24px ' + BODY; x.fillText(String(i + 1).padStart(2, '0'), P, Y);
+        x.fillStyle = '#ECE6DA'; x.font = '400 32px ' + BODY; x.fillText(it, P + 56, Y);
       });
+      x.fillStyle = '#2A2622'; x.fillRect(P, 920, w - 2 * P, 2);
+      x.fillStyle = '#A79E90'; x.font = '400 28px ' + BODY;
+      wrap(x, 'You leave with where I’d start, and why.', w - 2 * P).forEach((l, i) => x.fillText(l, P, 980 + i * 38));
       x.fillStyle = '#6F675D'; x.font = '400 22px ' + BODY;
       x.fillText('JPAX Media LLC · There’s a better way.', P, h - 72);
     },
     schedule: (x, w, h) => {
       const P = 70;
       x.fillStyle = '#ECE6DA'; x.fillRect(0, 0, w, h);
-      spaced(x, 5); x.fillStyle = '#78716C'; x.font = '500 24px ' + BODY; x.fillText('OPS AUDIT · THE SCHEDULE', P, 100); spaced(x, 0);
-      x.fillStyle = '#1C1917'; x.font = '300 60px ' + DISPLAY; x.fillText('Two weeks,', P, 182);
-      x.font = 'italic 300 60px ' + DISPLAY; x.fillStyle = '#2E7D4F'; x.fillText('start to finish.', P, 250);
-      const rows = [['Day 1', 'Kickoff call, 30 minutes'], ['Days 2–9', 'Every call to your line tracked'], ['Day 3', 'After-hours mystery shop'],
-        ['Day 5', 'Reviews and competitors pulled'], ['Days 10–12', 'Report card, money math, roadmap'], ['Day 13', 'Walkthrough call']];
+      spaced(x, 5); x.fillStyle = '#78716C'; x.font = '500 24px ' + BODY; x.fillText('DISCOVERY · HOW IT STARTS', P, 100); spaced(x, 0);
+      x.fillStyle = '#1C1917'; x.font = '300 60px ' + DISPLAY; x.fillText('Free to start,', P, 182);
+      x.font = 'italic 300 60px ' + DISPLAY; x.fillStyle = '#2E7D4F'; x.fillText('scoped in writing.', P, 250);
+      const rows = [['01', 'You tell me what’s getting harder'], ['02', 'I reply within one business day'], ['03', 'We talk for about 30 minutes, free'],
+        ['04', 'I tell you where I’d start, and why'], ['05', 'A diagnostic, only if the scope needs one'], ['06', 'A written proposal, with a deposit to start']];
       rows.forEach(([d, t], i) => {
         const Y = 350 + i * 128;
         x.fillStyle = '#E7E1D8'; x.fillRect(P, Y - 52, w - 2 * P, 2);
@@ -503,12 +494,12 @@
         x.fillStyle = '#1C1917'; x.font = '400 32px ' + BODY;
         wrap(x, t, w - 2 * P).forEach((l, k) => x.fillText(l, P, Y + 44 + k * 38));
       });
-      x.fillStyle = '#1C1917'; x.font = '600 30px ' + BODY; x.fillText('$2,000 flat', P, h - 104);
-      x.fillStyle = '#78716C'; x.font = '400 26px ' + BODY; x.fillText('Credited toward the install', P, h - 64);
+      x.fillStyle = '#1C1917'; x.font = '600 30px ' + BODY; x.fillText('The first conversation is free', P, h - 104);
+      x.fillStyle = '#78716C'; x.font = '400 26px ' + BODY; x.fillText('A diagnostic is credited to the build', P, h - 64);
     }
   };
 
-  // ---------- the custom apps, websites, audit and planetarium boards ----------
+  // ---------- the custom apps, websites, discovery and planetarium boards ----------
   const IMG = {};
   const pic = src => { if (!IMG[src]) { IMG[src] = new Image(); IMG[src].src = src; } return IMG[src].complete && IMG[src].naturalWidth ? IMG[src] : null; };
   const C = { night: '#0C0B0A', soil: '#161310', border: '#2A2622', paper: '#ECE6DA', stone: '#A79E90', dim: '#6F675D', green: '#8BE8A6', amber: '#D9A066' };
@@ -656,7 +647,7 @@
     'app-service': (x, w, h, t) => {
       const T = (t || 0) % 12, on = Math.floor(T / 3), P = 64;
       x.fillStyle = C.night; x.fillRect(0, 0, w, h);
-      head(x, P, 86, 'Brand Studio · custom app builds', 'Built around', 'how you work.', 62);
+      head(x, P, 86, 'Business Systems · custom apps', 'Built around', 'how you work.', 62);
       let cx = P; ['Quoting tools', 'Customer portals', 'Dashboards', 'Visualizers'].forEach(c => { cx += chip(x, cx, 196, c, false) + 14; });
       const steps = [['Show me how it runs', 'Your crew, your customers, the real day.'], ['Scope it', 'What the tool has to do, and nothing extra.'],
         ['Build it, test it', 'On real jobs before anyone relies on it.'], ['Ship it. It’s yours.', 'The code and the accounts are yours.']];
@@ -670,14 +661,14 @@
         x.fillStyle = C.stone; x.font = '400 25px ' + BODY; wrap(x, s[1], sw - 56).forEach((l, j) => x.fillText(l, X + 28, Y + 260 + j * 33));
       });
       x.fillStyle = C.paper; x.font = '600 32px ' + BODY; x.fillText('Custom app builds', P, h - 110);
-      x.fillStyle = C.green; x.font = '300 52px ' + DISPLAY; x.fillText('from $8,000', P + 330, h - 106);
+      x.fillStyle = C.green; x.font = '300 52px ' + DISPLAY; x.fillText('Quoted per project', P + 330, h - 106);
       foot(x, w, h, P, 'Owned by you when it ships');
     },
     // the website service
     'web-service': (x, w, h) => {
       const P = 56;
       x.fillStyle = C.night; x.fillRect(0, 0, w, h);
-      head(x, P, 80, 'Brand Studio · websites', 'People look you up.', '', 56);
+      head(x, P, 80, 'Creative Studio · websites', 'People look you up.', '', 56);
       x.fillStyle = C.green; x.font = 'italic 300 56px ' + DISPLAY; x.fillText('Make them call.', P, 206);
       [['Built around the jobs you want more of'], ['Fast on a phone, easy to book from'], ['Written to sound like you'], ['Your domain, your accounts'], ['One real person keeps it running']].forEach((r, k) => {
         const y = 300 + k * 66;
@@ -688,7 +679,7 @@
       x.fillStyle = C.stone; x.font = '500 28px ' + BODY; x.fillText('Website creation', P, h - 140); x.fillText('Web management', P, h - 84);
       x.fillStyle = C.paper; x.font = '600 30px ' + BODY; x.textAlign = 'right'; x.fillText('from $3,500', w - P, h - 140); x.fillText('from $400/mo', w - P, h - 84); x.textAlign = 'left';
     },
-    // the audit: the wall mirrors the laptop, the phone rings
+    // the discovery room: the wall mirrors the laptop, the phone rings
     'audit-wall': (x, w, h, t) => W.audit.laptop(x, w, h, t || 0),
     'audit-laptop': (x, w, h, t) => W.audit.laptop(x, w, h, t || 0),
     'audit-phone': (x, w, h, t) => W.audit.phone(x, w, h, t || 0),
@@ -705,7 +696,7 @@
         cx += chip(x, cx, 260 + row * 62, c, c === 'Nova') + 14;
       });
       x.fillStyle = C.stone; x.font = '400 28px ' + BODY;
-      wrap(x, 'What I open every morning. Every install I build runs on the same infrastructure.', w - 2 * P).forEach((l, j) => x.fillText(l, P, 450 + j * 40));
+      wrap(x, 'What I open every morning. It isn’t for sale, and your system won’t depend on it.', w - 2 * P).forEach((l, j) => x.fillText(l, P, 450 + j * 40));
       foot(x, w, h, P, 'Example data');
     },
     'jup-how': (x, w, h, t) => {
@@ -822,7 +813,7 @@
     if (ROOM_FX[r.id]) r.fx = ROOM_FX[r.id](r);
   }
 
-  // ---------- living rooms: the audit cabin's wired desk, the planetarium's sky ----------
+  // ---------- living rooms: the discovery room's wired desk, the planetarium's sky ----------
   const ROOM_FX = {
     cabin(r) {
       const lines = (r.meta.cables || []).map(pts => {
@@ -836,16 +827,16 @@
       let rang = -1;
       return time => {
         const T = W.reduce ? 27 : time % 30, ch = Math.min(5, Math.floor(T / 5)), lt = T - ch * 5;
-        const ringing = ch === 0 && lt > 0.5 && lt < 4.6 && ((lt - 0.5) % 2) < 1.5;
+        const rings = ch === 0 || ch === 3, ringing = rings && lt > 0.5 && lt < 4.6 && ((lt - 0.5) % 2) < 1.5;
         lines.forEach((L, n) => L.pulses.forEach((g, k) => {
           // the phone's cable carries the call while it rings; the screen cable runs all the time
-          const run = n === 1 || (ch === 0 && lt > 0.5) || ch === 3, u = ((T * (n ? 0.3 : 0.55)) + k / 3) % 1;
+          const run = n === 1 || (rings && lt > 0.5), u = ((T * (n ? 0.3 : 0.55)) + k / 3) % 1;
           if (run && !W.reduce) { L.curve.getPoint(u, g.position); g.material.opacity = 0.9 * Math.sin(u * Math.PI); } else g.material.opacity = 0;
         }));
         ring.material.opacity = W.reduce ? 0 : ringing ? 0.3 + 0.3 * Math.abs(Math.sin(time * 14)) : 0;
-        const burst = ch === 0 ? Math.floor((lt - 0.5) / 2) : -1;
+        const burst = rings ? ch * 10 + Math.floor((lt - 0.5) / 2) : -1;
         if (ringing && burst !== rang) { rang = burst; if (W.audit) W.audit.ring(1.5, 0.05); }
-        if (ch !== 0) rang = -1;
+        if (!rings) rang = -1;
       };
     },
     jupiter(r) {
@@ -1037,7 +1028,6 @@
     BOARDS[id](c.ctx, c.c.width, c.c.height, t);
     c.tex.needsUpdate = true;
   }
-  W.on('numbers', () => { if (rooms.cabin && rooms.cabin.meta) drawBoard(rooms.cabin, 'report'); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => Object.values(rooms).forEach(r => r.meta && Object.keys(r.boards).forEach(id => drawBoard(r, id))));
 
   // ---------- the cinema's film picker ----------
@@ -1140,7 +1130,6 @@
     const c = hud.card;
     c.classList.toggle('julian', !!info.julian);
     c.innerHTML = '<div class="eyebrow">' + info.eyebrow + '</div><h2>' + info.h + '</h2><p>' + info.body + '</p>'
-      + (info.calc ? W.calcHTML(true) : '')
       + (info.films ? '<button class="btn sit" type="button" data-watch>Sit down and watch</button>'
         + '<div class="films" role="group" aria-label="Films">' + FILMS.map(f => '<button type="button" data-film="' + f.id + '" aria-pressed="' + (f.id === film) + '"><span>' + f.name + '</span><small>' + f.by + '</small></button>').join('') + '</div>' : '')
       + (info.offers ? '<div class="offers">' + info.offers.map(o => '<div class="offer"><span>' + o[0] + '</span><span>' + o[1] + '</span></div>').join('') + '</div>' : '')
@@ -1151,7 +1140,6 @@
         + (info.primary ? '<a class="btn" href="' + info.primary[1] + '" target="_blank" rel="noopener">' + info.primary[0] + '</a>' : '')
         + (info.link ? '<a class="text-link" href="' + info.link[1] + '" target="_blank" rel="noopener">' + info.link[0] + '</a>' : '') + '</div>' : '')
       + '<button class="inside-close" type="button" aria-label="Close">×</button>';
-    if (info.calc) W.bindCalc(c);
     c.querySelectorAll('[data-film]').forEach(b => b.addEventListener('click', () => playFilm(b.dataset.film)));
     c.querySelectorAll('[data-watch]').forEach(b => b.addEventListener('click', () => watch(true)));
     c.querySelector('.inside-close').addEventListener('click', closeCard);
