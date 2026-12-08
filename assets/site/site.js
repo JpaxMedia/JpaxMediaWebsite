@@ -47,7 +47,7 @@
     var total = journey.offsetHeight - innerHeight;
     var p = total > 0 ? Math.min(1, Math.max(0, -rect.top / total)) : 0;
     stage.style.setProperty('--p', p.toFixed(4));
-    var idx = p < .34 ? 0 : p < .67 ? 1 : 2;
+    var idx = Math.round(p * (stops.length - 1));
     stops.forEach(function (s, i) { s.classList.toggle('on', rect.top < innerHeight * .5 && rect.bottom > innerHeight * .5 && i === idx); });
   }
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
@@ -94,7 +94,7 @@
   });
 
   /* ---- Booking form (Netlify Forms: project-inquiry) ---- */
-  var form = document.getElementById('audit-form');
+  var form = document.getElementById('project-form');
   if (form) (function () {
     var interest = document.getElementById('f-interest');
     var laneInputs = form.querySelectorAll('input[name="lane"]');
@@ -106,41 +106,44 @@
     var bookSteps = document.querySelectorAll('#book-steps li');
     var notes = document.getElementById('f-notes');
     var copy = {
-      'Ops Audit': ['Request my audit', '$2,000 flat, credited to the install.'],
-      'System Install': ['Ask about an install', 'From $12,000. Every install starts with the audit.'],
+      'Business Systems project': ['Discuss my project', 'The first conversation is free. Systems are quoted per project.'],
+      'Custom app or portal': ['Tell me about the app', 'Quoted per project, after we talk.'],
+      'Operations Diagnostic': ['Ask about a diagnostic', 'Optional. Priced to the scope, credited to the build.'],
       'Operating Partner': ['Ask about a partnership', 'From $1,500 a month.'],
       'Website creation': ['Ask about a website', 'Websites from $3,500.'],
       'Web management': ['Ask about web management', 'From $400 a month.'],
-      'Custom app build': ['Tell me about the app', 'Custom apps from $8,000.'],
+      'Brand identity and strategy': ['Ask about your brand', 'Quoted per project.'],
       'Content branding': ['Ask about content', 'From $1,200 a month.'],
       'Video Studio': ['Ask about a video', 'From $1,200 a video, or from $2,500 a month.'],
       'Ad campaigns': ['Ask about a campaign', 'From $1,500 a month plus ad spend.'],
-      'Not sure yet': ['Send it over', "I'll tell you where I'd start."]
+      'Not sure yet': ['Send it over', "The first conversation is free. I'll tell you where I'd start."]
     };
     // What the booking column says for each lane. The first interest is the default when a lane is picked.
     var laneCopy = {
-      'Systems': {
-        first: 'Ops Audit', title: 'Book your <em>Ops Audit.</em>', intro: 'Tell me about the business. I read every request myself.',
-        steps: ['I reply within one business day.', 'We book a 30-minute kickoff call.', 'Two weeks later, you have the number.'],
-        notes: "What's bugging you most: missed calls, estimates, reviews..."
+      'Business Systems': {
+        first: 'Business Systems project', title: 'Tell me how the business <em>runs today.</em>', intro: "Where the work comes in, how it gets scheduled, quoted, and followed up, and what's getting harder as you grow. I read every request myself.",
+        steps: ['I reply within one business day.', 'We talk for 30 minutes. Free, and no pitch.', 'If there is a fit, you get a written proposal: the scope, the price, and who owns what.'],
+        notes: 'Where it breaks down today: intake, scheduling, estimates, follow-up, reporting...'
       },
-      'Studio': {
+      'Creative Studio': {
         first: 'Website creation', title: 'Start a <em>Studio project.</em>', intro: 'Tell me about the business and what you want people to see. I read every request myself.',
         steps: ['I reply within one business day.', 'We get on a call and talk through the work.', 'You see the scope and the price before anything starts.'],
         notes: 'What you have now, what you want, and any sites or brands you admire...'
       },
       'Not sure': {
-        first: 'Not sure yet', title: 'Tell me <em>where it hurts.</em>', intro: "Tell me what's going on. I read every request myself.",
-        steps: ['I reply within one business day.', 'We talk it through for 30 minutes.', "I tell you which lane I'd start with, and why."],
-        notes: "What's frustrating you most right now..."
+        first: 'Not sure yet', title: 'Discuss your <em>project.</em>', intro: "Tell me what's going on. I read every request myself.",
+        steps: ['I reply within one business day.', 'We talk it through for 30 minutes. Free.', "I tell you where I'd start, and why. If I'm not the right fit, I'll say so."],
+        notes: "What's getting harder as the business grows..."
       }
     };
     var fromLink = {
-      audit: 'Ops Audit', install: 'System Install', partner: 'Operating Partner',
-      website: 'Website creation', webcare: 'Web management', app: 'Custom app build',
-      content: 'Content branding', video: 'Video Studio', ads: 'Ad campaigns', admanagement: 'Ad campaigns', unsure: 'Not sure yet'
+      systems: 'Business Systems project', app: 'Custom app or portal', diagnostic: 'Operations Diagnostic', partner: 'Operating Partner',
+      website: 'Website creation', webcare: 'Web management', brand: 'Brand identity and strategy',
+      content: 'Content branding', video: 'Video Studio', ads: 'Ad campaigns', admanagement: 'Ad campaigns', unsure: 'Not sure yet',
+      // Links from the retired audit-era site still land somewhere sensible.
+      audit: 'Business Systems project', install: 'Business Systems project'
     };
-    var laneLink = { systems: 'Systems', studio: 'Studio', unsure: 'Not sure' };
+    var laneLink = { systems: 'Business Systems', studio: 'Creative Studio', unsure: 'Not sure' };
 
     // The static HTML lists every option so Netlify sees them all; the menu only shows the picked lane's.
     var groups = {};
@@ -152,15 +155,15 @@
     }
     function currentLane() {
       var c = form.querySelector('input[name="lane"]:checked');
-      return c ? c.value : 'Systems';
+      return c ? c.value : 'Not sure';
     }
     function syncInterest() {
-      var c = copy[interest.value] || copy['Ops Audit'];
+      var c = copy[interest.value] || copy['Not sure yet'];
       submitBtn.firstChild.nodeValue = c[0] + ' ';
       submitFine.textContent = c[1];
     }
     function setLane(lane, want) {
-      var l = laneCopy[lane] || laneCopy['Systems'];
+      var l = laneCopy[lane] || laneCopy['Not sure'];
       laneInputs.forEach(function (r) { r.checked = r.value === lane; });
       // A requested interest (link or button) wins if it belongs here; a plain lane switch keeps the pick only if it fits.
       var fits = want !== undefined
@@ -168,7 +171,7 @@
         : laneOf(interest.value) === lane;
       var pick = want !== undefined ? want : interest.value;
       interest.textContent = '';
-      (groups[lane] ? [groups[lane]] : [groups.Systems, groups.Studio]).forEach(function (g) { interest.appendChild(g); });
+      (groups[lane] ? [groups[lane]] : [groups['Business Systems'], groups['Creative Studio']]).forEach(function (g) { interest.appendChild(g); });
       interest.appendChild(unsureOpt);
       interest.value = fits ? pick : l.first;
       bookTitle.innerHTML = l.title;
@@ -187,7 +190,7 @@
     });
     var params = new URLSearchParams(location.search);
     var askedInterest = fromLink[params.get('interest')];
-    var askedLane = laneLink[params.get('lane')] || laneOf(askedInterest) || 'Systems';
+    var askedLane = laneLink[params.get('lane')] || laneOf(askedInterest) || 'Not sure';
     setLane(askedLane, askedInterest || laneCopy[askedLane].first);
 
     form.addEventListener('submit', function (e) {
