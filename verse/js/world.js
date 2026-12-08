@@ -24,7 +24,7 @@
       h: 'People look us up, then call <em>someone else.</em>',
       body: 'A custom site built around the jobs you want more of. Fast on a phone, easy to book from, written to sound like you. Your domain, your accounts.',
       offers: [['Website creation', 'from $3,500'], ['Web management', 'from $400/mo']],
-      proof: { text: 'Six sites I built, live on the phones: Southern Pavers, 27 Birds, Apex Trophy Expeditions, Anthony D’Antonio’s music hub, Bats Reacts, and jpaxmedia.com. The Southern Pavers site has tracked 1,706 visitors with the system behind it, and I still run the 27 Birds site and its lead system.', src: 'Visitor count: JPAX pixel' },
+      proof: { text: 'Six sites I built, live on the phones: Southern Pavers, 27 Birds, Apex Trophy Expeditions, Anthony D’Antonio’s music hub, Bats Reacts, and jpaxmedia.com. The Southern Pavers site has tracked 1,706 visitors with the system behind it, and I still manage the 27 Birds site: security, maintenance, and hosting.', src: 'Visitor count: JPAX pixel' },
       room: ['storefront', 'Book from the phone'],
       link: { label: 'Walk the Studio route', href: 'https://jpaxmedia.com/studio' } },
     { t: 0.49, rail: 'What I build', lane: 'systems',
