@@ -110,7 +110,7 @@
     function view(v) {
       root.querySelectorAll('.d-side button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-v') === v ? 'true' : 'false'); });
       root.querySelectorAll('.d-view').forEach(function (el) { el.hidden = el.getAttribute('data-view') !== v; });
-      $('d-title').textContent = { overview: 'Here’s the business right now.', calls: 'Every call, answered or saved.', estimates: 'No estimate goes cold.', reviews: 'Finished jobs become proof.' }[v];
+      $('d-title').textContent = { overview: 'Here’s the business right now.', calls: 'Every call, in one place.', estimates: 'No estimate goes cold.', reviews: 'Finished jobs become proof.' }[v];
     }
 
     root.addEventListener('click', function (e) {
@@ -162,7 +162,7 @@
       live.classList.add('alert'); $('d-live-text').textContent = 'Incoming call · crew is on a job';
       toast('Missed call · ' + c.num, 'Everyone’s on a job. Nobody picks up.', true);
       setTimeout(function () {
-        live.classList.remove('alert'); $('d-live-text').textContent = 'System on · answering 24/7';
+        live.classList.remove('alert'); $('d-live-text').textContent = 'System on · example data';
         var id = nextId++;
         inq.unshift({ id: id, name: c.num, src: 'call', time: '6:4' + (1 + simN) + ' PM', what: 'New caller', status: 'texted',
           tl: [['6:4' + (1 + simN) + ' PM', 'Call missed. Crew was on a job.', ''], ['+38 SEC', 'Text-back sent: "Sorry we missed you! What can we help with?"', 'sys']] });

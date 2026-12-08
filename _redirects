@@ -12,19 +12,18 @@
 /blog                                  /                       301!
 /blog/*                                /                       301!
 
-# Booking and pricing pages go to the Ops Audit
-/start                                 /ops-audit              301!
-/start.html                            /ops-audit              301!
-/pricing                               /ops-audit              301!
-/pricing.html                          /ops-audit              301!
+# The retired Ops Audit and the old pricing page go to the discovery page (/start)
+/ops-audit                             /start                  301!
+/ops-audit.html                        /start                  301!
+/pricing                               /start                  301!
+/pricing.html                          /start                  301!
 
-# Old portfolio pages go to the case study
-/work                                  /work/southern-pavers   301!
-/work.html                             /work/southern-pavers   301!
-/portfolio                             /work/southern-pavers   301!
-/portfolio.html                        /work/southern-pavers   301!
-/labs                                  /work/southern-pavers   301!
-/labs.html                             /work/southern-pavers   301!
+# Old portfolio pages go to the work index
+/work.html                             /work                   301!
+/portfolio                             /work                   301!
+/portfolio.html                        /work                   301!
+/labs                                  /work                   301!
+/labs.html                             /work                   301!
 
 # Retired pages, products, and tools
 /services                              /   301!

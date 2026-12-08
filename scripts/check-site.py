@@ -113,26 +113,26 @@ def main() -> int:
                 if nav.get("id") != "primary-navigation":
                     errors.append(f"{relative}: mobile navigation needs id primary-navigation")
 
-        if relative == Path("ops-audit.html"):
+        if relative == Path("start.html"):
             project_forms = [form for form in parser.forms if form.get("name") == "project-inquiry"]
             if len(project_forms) != 1:
-                errors.append("ops-audit.html: expected one project-inquiry form")
+                errors.append("start.html: expected one project-inquiry form")
             else:
                 project_form = project_forms[0]
                 if "data-netlify" not in project_form:
-                    errors.append("ops-audit.html: project form must use Netlify Forms")
+                    errors.append("start.html: project form must use Netlify Forms")
                 if project_form.get("action") != "/thank-you":
-                    errors.append("ops-audit.html: project form needs the branded success page")
+                    errors.append("start.html: project form needs the branded success page")
                 if project_form.get("netlify-honeypot") != "bot-field":
-                    errors.append("ops-audit.html: project form needs the bot-field honeypot")
+                    errors.append("start.html: project form needs the bot-field honeypot")
             form_name_inputs = [
                 item for item in parser.inputs
                 if item.get("name") == "form-name" and item.get("value") == "project-inquiry"
             ]
             if len(form_name_inputs) != 1:
-                errors.append("ops-audit.html: project form-name field is missing")
+                errors.append("start.html: project form-name field is missing")
             if "Site preview" in source:
-                errors.append("ops-audit.html: preview-only form note must be removed")
+                errors.append("start.html: preview-only form note must be removed")
 
         if not relative.parts[0] in ("client", "visibility-score") and relative.suffix == ".html":
             if "/assets/js/jpax-site-intelligence.js" not in source:
@@ -145,6 +145,9 @@ def main() -> int:
     shared_script = (ROOT / "assets/js/main.js").read_text(encoding="utf-8")
     if 'isOpen ? "Close navigation" : "Open navigation"' not in shared_script:
         errors.append("assets/js/main.js: menu accessible label state is missing")
+
+    if (ROOT / "ops-audit.html").exists():
+        errors.append("ops-audit.html: the retired Ops Audit page must stay redirected to /start")
 
     retired_roots = ("demos", "free-website", "prospect-dashboard", "blog", "roast", "oracle", "anchor")
     for retired_root in retired_roots:
@@ -161,8 +164,8 @@ def main() -> int:
         ("/blog/freelancer-to-founder", "/about", "301!"),
         ("/blog/southern-pavers-case-study", "/work/southern-pavers", "301!"),
         ("/blog/*", "/", "301!"),
-        ("/start", "/ops-audit", "301!"),
-        ("/pricing", "/ops-audit", "301!"),
+        ("/ops-audit", "/start", "301!"),
+        ("/pricing", "/start", "301!"),
     )
     for redirect in required_retirement_redirects:
         if redirect not in redirect_rules:
