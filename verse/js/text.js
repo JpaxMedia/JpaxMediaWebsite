@@ -23,7 +23,6 @@
     STOPS.forEach((s, i) => {
       h += '<section><div class="eyebrow">Stop ' + (i + 1) + ' · ' + s.eyebrow + '</div><h3>' + plain(s.h) + '</h3><p>' + s.body + '</p>';
       if (s.julian) h += '<blockquote class="julian"><div class="eyebrow">From Julian</div>' + s.julian + '</blockquote>';
-      if (s.calc && W.calcHTML) h += W.calcHTML(true);
       h += offerList(s.offers);
       if (s.note) h += '<p class="note">' + s.note + '</p>';
       if (s.quote) h += '<p class="quote">“' + s.quote + '”</p>';
@@ -69,7 +68,6 @@
     h += '<footer class="textv-sign"><strong>JPAX Media LLC</strong><br>Julian Johnson, Founder<br>'
       + link('jpaxmedia.com', 'https://jpaxmedia.com') + ' · <a href="mailto:julian@jpaxmedia.com">julian@jpaxmedia.com</a> · (860) 494-3090<br>Greenville, South Carolina<br><em>There’s a better way.</em></footer>';
     body.innerHTML = h;
-    if (W.bindCalc) W.bindCalc(body);
   }
 
   let back = null;

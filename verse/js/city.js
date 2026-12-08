@@ -4,7 +4,7 @@
   const W = window.JPAXWorld;
   // walk up to a feature building and its story comes up
   const SPOTS = [
-    { id: 'cinema-screen', r: 15, eyebrow: 'Brand Studio · Video Studio', h: 'Tonight’s program: <em>client films.</em>',
+    { id: 'cinema-screen', r: 15, eyebrow: 'Creative Studio · Video Studio', h: 'Tonight’s program: <em>client films.</em>',
       body: 'On the big screen: the JPAX brand film, then a walkthrough of the outdoor builder I made for Southern Pavers, then 27 Birds playing “Train Train” live. In the display cases: edited and drone work for Southern Pavers. Inside, a screen where you choose what plays.',
       offers: 'Edited from $1,200 · Animated from $2,500 · Filmed from $3,500', room: ['cinema', 'Step inside and pick a film'], link: ['See the Video Studio', 'https://jpaxmedia.com/video-studio'] },
     { id: 'yard-ad', r: 14, eyebrow: 'Client work · Southern Pavers', h: 'One video. <em>58 conversations.</em>',
@@ -15,7 +15,7 @@
       small: 'Results reported by 27 Birds. Exact numbers kept private at the band’s request.', offers: 'Campaigns from $1,500/mo plus ad spend',
       link: ['Visit 27birdsband.com', 'https://27birdsband.com'] },
     { id: 'gate-north', r: 15, eyebrow: 'Downtown · how it’s laid out', h: 'Southern Pavers starts <em>here.</em>',
-      body: 'This first block is Southern Pavers: the patio visualizer explained on the arch, the website I built them on the wall, “3 Mistakes” over the paver yard, their own job footage cut down, my drone over their work, and a showroom you can walk into. The first cross street is Apex Trophy Expeditions: a film of the website I built at one end, the booking system I’m building at the other, and their lodge. The middle block is mine: the studio, the cinema, the shops where the Ops Audit and the System live. Past the second cross street, it’s 27 Birds and their venue.',
+      body: 'This first block is Southern Pavers: the patio visualizer explained on the arch, the website I built them on the wall, “3 Mistakes” over the paver yard, their own job footage cut down, my drone over their work, and a showroom you can walk into. The first cross street is Apex Trophy Expeditions: a film of the website I built at one end, the booking system I’m building at the other, and their lodge. The middle block is mine: the studio, the cinema, the discovery room, and the handoff room. Past the second cross street, it’s 27 Birds and their venue.',
       small: 'Ember Coffee is a sample, not a client. The Jupiter tour runs on phantom clients and example data.',
       offers: 'Edited from $1,200 · Animated from $2,500 · Filmed from $3,500', link: ['See the Video Studio', 'https://jpaxmedia.com/video-studio'] },
     { id: 'bb-party', r: 11, eyebrow: 'Client work · 27 Birds', h: 'A house-party ad, <em>shot and cut by me.</em>',
@@ -45,20 +45,21 @@
     studio: { eyebrow: 'JPAX · The studio', h: 'Where the films <em>get cut.</em>',
       body: 'My desk, the monitors, the camera kit, and 27 Birds on the TV. The middle of town is JPAX: the cinema, and a door for each thing I do.',
       room: ['studio', 'Step inside'] },
-    cabin: { eyebrow: 'JPAX · Ops Audit', h: 'Two weeks on your phone line. <em>$2,000 flat.</em>',
-      body: 'Inside: a phone wired to a laptop, the explainer on the big screen, and a report card built from your own numbers.', room: ['cabin', 'Step inside'] },
-    hall: { eyebrow: 'JPAX · Systems', h: 'The install, <em>handed over.</em>',
-      body: 'Inside: the one dashboard the install hands you, the monthly scorecard, and the seat.', small: 'The screens inside show example figures.',
-      offers: 'System Install from $12,000 · Operating Partner from $1,500/mo', room: ['hall', 'Step inside'] },
+    cabin: { eyebrow: 'Business Systems · Discovery', h: 'It starts with <em>a conversation.</em>',
+      body: 'Inside: how the work moves through a growing company, where it stalls, and how the first conversation goes.',
+      offers: 'Discovery conversation free · Operations Diagnostic optional, priced to the scope', room: ['cabin', 'Step inside'] },
+    hall: { eyebrow: 'Business Systems · The handoff', h: 'Built, trained, <em>handed over.</em>',
+      body: 'Inside: one kind of owner view, the monthly scorecard, and what stays yours.', small: 'The screens inside show example figures.',
+      offers: 'Business Systems quoted per project · Operating Partner from $1,500/mo', room: ['hall', 'Step inside'] },
     storefront: { eyebrow: 'JPAX · Websites', h: 'Every site I’ve built, <em>live.</em>',
       body: 'Inside: Southern Pavers, 27 Birds, Apex, Anthony D’Antonio’s music hub, Bats Reacts and jpaxmedia.com, plus how a website build works.',
       offers: 'Website creation from $3,500 · Web management from $400/mo', room: ['storefront', 'Step inside'] },
-    cinema: { eyebrow: 'Brand Studio · Video Studio', h: 'The cinema. <em>Pick a film.</em>',
+    cinema: { eyebrow: 'Creative Studio · Video Studio', h: 'The cinema. <em>Pick a film.</em>',
       body: 'Nineteen films inside: Southern Pavers, 27 Birds, Apex Trophy Expeditions, the Video Studio’s own, a Jupiter tour and Ember Coffee, a sample.',
       offers: 'Edited from $1,200 · Animated from $2,500 · Filmed from $3,500', room: ['cinema', 'Step inside'] },
-    workshop: { eyebrow: 'JPAX · Custom apps', h: 'The apps I’ve built, <em>running.</em>',
+    workshop: { eyebrow: 'Business Systems · Custom apps', h: 'The apps I’ve built, <em>running.</em>',
       body: 'Inside: the Southern Pavers patio visualizer, the Apex booking system I’m building, Jupiter, and how a custom app build works.',
-      offers: 'Custom app builds from $8,000', room: ['workshop', 'Step inside'] },
+      offers: 'Custom app builds quoted per project', room: ['workshop', 'Step inside'] },
     jupiter: { eyebrow: 'Jupiter', h: 'I run JPAX on <em>my own system.</em>',
       body: 'Step into the planetarium: Jupiter in the middle, every client in orbit around it, and the screens that show how it works, with Nova drafting and me approving.',
       small: 'Shown on phantom clients and example data.', room: ['jupiter', 'Step into the planetarium'], link: ['See Jupiter', 'https://jpaxmedia.com/jupiter'] }
@@ -185,8 +186,8 @@
 
   // every way in is marked: a lit ENTER blade beside the door that reads from down the street,
   // and a warm pool of light on the sidewalk. Walk into the doorway and you're inside.
-  const DOOR_NAME = { pavers: 'Southern Pavers', storefront: 'JPAX · Websites', workshop: 'JPAX · Custom apps', cabin: 'JPAX · Ops Audit',
-    studio: 'JPAX · The studio', hall: 'JPAX · Systems', apex: 'Apex · the lodge', birds: '27 Birds', cinema: 'The cinema', jupiter: 'The planetarium' };
+  const DOOR_NAME = { pavers: 'Southern Pavers', storefront: 'JPAX · Websites', workshop: 'JPAX · Custom apps', cabin: 'JPAX · Discovery',
+    studio: 'JPAX · The studio', hall: 'JPAX · Handoff', apex: 'Apex · the lodge', birds: '27 Birds', cinema: 'The cinema', jupiter: 'The planetarium' };
   const doorMarks = [];
   let poolTex = null;
   function addDoorMark(d) {
@@ -300,7 +301,7 @@
     cinema: marquee('VIDEO STUDIO  ·  SEND THE IDEA. GET THE FILM.'),
     venue: marquee('27 BIRDS  ·  NOW BOOKING HOUSE PARTIES'),
     yard: plaque('JPAX CLIENT WORK', 'One video.', '58 conversations.', 'Southern Pavers “3 Mistakes”: planned, scripted, shot and run by JPAX. $8.15 per conversation, under $500 in ad spend.', 'Meta figures through Sept 25, 2026'),
-    jupiter: plaque('JUPITER', 'I run JPAX on', 'my own system.', 'My private operations cockpit. Every install runs on the same infrastructure.', '')
+    jupiter: plaque('JUPITER', 'I run JPAX on', 'my own system.', 'My private operations cockpit. It isn’t for sale, and your system won’t depend on it.', '')
   };
   function addBoard(b) {
     const draw = BOARDS[b.kind]; if (!draw) return;

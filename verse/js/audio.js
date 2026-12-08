@@ -1,7 +1,8 @@
 (() => {
   // Sound for the JPAX-verse: ambience, a music bed, small effects, and Nova's voice guiding each stop.
   // Off until the visitor turns it on. Files live in audio/ (Nova, Julian's ElevenLabs voice, read slow; script approved by Julian Nov 2, 2026;
-  // his own earlier takes are kept in audio-julian/, unpublished).
+  // his own earlier takes are kept in audio-julian/, unpublished). The welcome, Understand, Design & build, Jupiter and closing lines were
+  // re-recorded Dec 7, 2026 for the v3 story (Julian's clone voice); the calculator line is gone with the calculator.
   const W = window.JPAXWorld;
   const btn = document.getElementById('sound');
   if (!btn) return;
@@ -10,10 +11,10 @@
   if (!AC) { btn.hidden = true; return; }
 
   const VOICE = {
-    stop: ['v01-welcome.mp4', 'v02-get-seen', 'v03-get-chosen', 'v04-build-it', 'v05-ops-audit', 'v06-install', 'v07-partner'],
-    city: 'v08-downtown', close: 'v14-close', numbers: 'v13-report-card',
+    stop: ['v01-welcome-v3.mp4', 'v02-get-seen', 'v03-get-chosen', 'v04-build-it', 'v05-understand', 'v06-build', 'v07-partner'],
+    city: 'v08-downtown', close: 'v14-discuss',
     inside: { road: 'v15-inside-road', street: 'v15-inside-street' },
-    spot: { 'cinema-screen': 'v09-cinema', 'yard-ad': 'v10-paver-yard', 'venue-window': 'v11-27-birds', jupiter: 'v12-jupiter' }
+    spot: { 'cinema-screen': 'v09-cinema', 'yard-ad': 'v10-paver-yard', 'venue-window': 'v11-27-birds', jupiter: 'v12-jupiter-v3' }
   };
   const PREF = 'jpax-world-sound';
 
@@ -113,8 +114,6 @@
     stopTimer = setTimeout(() => { if (currentStop === i && !W.walking) say(VOICE.stop[i], 'stop' + i, i === 6 ? VOICE.close : null); }, 900);
   });
   W.on('installed', v => { if (v) fx('chime', 0.55); });
-  let numTimer = 0;
-  W.on('numbers', () => { clearTimeout(numTimer); numTimer = setTimeout(() => say(VOICE.numbers, 'numbers'), 2200); });
   W.on('city', walking => {
     fx('whoosh', 0.5); setScene(walking);
     if (walking) setTimeout(() => say(VOICE.city, 'city'), 900); else stopVoice();
