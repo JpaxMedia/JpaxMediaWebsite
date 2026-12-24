@@ -967,3 +967,63 @@
   .apex-shots .scr { background: #12100D; }
   .apex-shots figcaption { padding: 14px 18px 16px; color: var(--stone); font-size: 13.5px; line-height: 1.5; border-top: 1px solid var(--border); }
   @media (max-width: 760px) { .apex-shots { grid-template-columns: minmax(0, 1fr); } }
+
+/* December. The decorations scroll away with the opening screen. */
+.december .hero::after {
+  content: ""; position: absolute; top: 0; left: 32%; z-index: 51;
+  width: clamp(115px, 11vw, 164px); aspect-ratio: 10 / 9;
+  background: url("ornaments.svg") center / contain no-repeat; pointer-events: none;
+}
+.snow-toggle {
+  display: grid; place-items: center; width: 44px; height: 44px; flex: none;
+  margin: 0 auto 0 -19px; padding: 0; border: none; border-radius: 50%;
+  background: transparent; color: var(--stone); cursor: pointer;
+}
+.snow-toggle[aria-pressed="true"] { color: var(--paper); }
+.snow-toggle[aria-pressed="false"]::after {
+  content: ""; position: absolute; width: 24px; height: 1px; transform: rotate(45deg);
+  background: currentColor; box-shadow: 0 1px var(--night), 0 -1px var(--night);
+}
+.snow-toggle:hover { background: var(--rule); }
+.snowfall {
+  --fall: min(100svh, 900px);
+  position: absolute; inset: 0 0 auto; height: var(--fall); overflow: hidden;
+  pointer-events: none; z-index: 4; color: var(--paper);
+  mask-image: linear-gradient(transparent, black 13%, transparent 98%),
+    linear-gradient(90deg, black, #0003 18% 78%, black);
+  mask-composite: intersect;
+}
+.snowfall.home {
+  mask-image: linear-gradient(transparent, black 11% 79%, transparent),
+    radial-gradient(ellipse 22% 50% at 76% 34%, transparent 32%, black 86%),
+    radial-gradient(ellipse 32% 47% at 27% 54%, #0002 45%, black);
+  mask-composite: intersect;
+}
+.snowfall i {
+  position: absolute; top: 0; aspect-ratio: 1; border-radius: 50%;
+  background: currentColor; box-shadow: 0 0 4px currentColor;
+  animation: snowfall linear infinite;
+}
+.snowfall i:nth-child(4n) { filter: blur(1.4px); }
+@keyframes snowfall {
+  from { transform: translate(0, -8px); }
+  33% { transform: translate(22px, calc(var(--fall) * .33)); }
+  70% { transform: translate(-8px, calc(var(--fall) * .7)); }
+  to { transform: translate(18px, var(--fall)); }
+}
+@media (max-width: 1160px) {
+  .december .hero::after { left: calc(50% - 244px); width: 11%; }
+}
+@media (max-width: 900px) {
+  .december .hero::after {
+    top: 62px; left: auto; right: 3%; width: clamp(80px, 23vw, 130px); z-index: 3;
+    mask-image: linear-gradient(transparent, black 22%);
+  }
+  .snow-toggle { margin: 0 -20px 0 auto; }
+  .snowfall.home {
+    mask-image: linear-gradient(transparent, black 12% 50%, transparent),
+      radial-gradient(ellipse 45vw 57vw at 43% 36vw, transparent 38%, black 87%);
+  }
+}
+@media (prefers-reduced-motion: reduce) { .snowfall i { animation-play-state: paused; } }
+@media print { .snowfall, .snow-toggle, .december .hero::after { display: none; } }
