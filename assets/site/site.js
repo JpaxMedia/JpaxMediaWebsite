@@ -18,6 +18,50 @@
   window.addEventListener('hashchange', closeMenu);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && bar.classList.contains('open')) { closeMenu(); menuBtn.focus(); } });
 
+  /* ---- December decorations ---- */
+  var heroImg = document.getElementById('hero-img');
+  if (new Date().getMonth() === 11) (function () {
+    document.body.classList.add('december');
+    var snow = document.createElement('div');
+    snow.className = heroImg ? 'snowfall home' : 'snowfall';
+    snow.setAttribute('aria-hidden', 'true');
+    var count = Math.min(96, Math.ceil(innerWidth / 14));
+    for (var f = 0; f < count; f++) {
+      var flake = document.createElement('i');
+      var depth = Math.random();
+      flake.style.left = ((f + Math.random()) / count * 100) + '%';
+      flake.style.width = 1.5 + depth * 3.5 + 'px';
+      flake.style.opacity = .32 + depth * .5;
+      var duration = 24 - depth * 14;
+      flake.style.animationDuration = duration + 's';
+      flake.style.animationDelay = -Math.random() * duration + 's';
+      snow.appendChild(flake);
+    }
+    document.body.appendChild(snow);
+
+    var toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'snow-toggle';
+    toggle.setAttribute('aria-label', 'Snowfall');
+    toggle.innerHTML = '<svg width="20" height="20" viewBox="-12 -12 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">' +
+      [0, 60, 120].map(function (angle) {
+        return '<path transform="rotate(' + angle + ')" d="M0-11V11M-3-8L0-5 3-8M-3 8L0 5 3 8"/>';
+      }).join('') + '</svg>';
+    function showSnow(visible) {
+      snow.hidden = !visible;
+      toggle.setAttribute('aria-pressed', String(visible));
+      toggle.title = visible ? 'Hide snow' : 'Show snow';
+    }
+    var visible = true;
+    try { visible = sessionStorage.getItem('jpax_snow') !== 'off'; } catch (err) {}
+    showSnow(visible);
+    toggle.addEventListener('click', function () {
+      showSnow(snow.hidden);
+      try { sessionStorage.setItem('jpax_snow', snow.hidden ? 'off' : 'on'); } catch (err) {}
+    });
+    bar.querySelector('.brand').after(toggle);
+  })();
+
   /* ---- Arriving from another page with #section: land on it once layout settles ---- */
   var landing = location.hash && document.getElementById(location.hash.slice(1));
   if (landing) {
@@ -34,7 +78,6 @@
   var journey = document.getElementById('how');
   var stage = journey && journey.querySelector('.stage');
   var stops = journey ? journey.querySelectorAll('.stops span') : [];
-  var heroImg = document.getElementById('hero-img');
   var ticking = false;
   function update() {
     ticking = false;
